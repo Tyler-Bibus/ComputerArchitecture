@@ -1,0 +1,729 @@
+m255
+K4
+z2
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+Z2 !s12c _opt1
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R0
+R1
+!s11e vcom 2024.2 2024.05, May 20 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z3 d/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic
+T_opt
+!s110 1743275315
+V3G=@?LkbDL:5?enCokF@V0
+Z4 04 8 8 work tb_fetch behavior 1
+=8-7486e228c7aa-67e84533-6a3ec-3834
+R1
+Z5 !s12f OEM100
+Z6 !s12b OEM100
+Z7 !s124 OEM100
+Z8 !s135 nogc
+o-quiet -auto_acc_if_foreign -work work +acc
+Z9 tCvgOpt 0
+n@_opt
+Z10 OL;O;2024.2;79
+T_opt1
+!s110 1742422991
+VVf31XS;NcV`G2VoVn79NY0
+R4
+=1-0050569bcccc-67db43ce-cef34-623f
+R1
+R5
+R6
+R7
+R8
+o-quiet -auto_acc_if_foreign -work work
+R9
+n@_opt1
+R10
+R3
+Eandg2
+Z11 w1742487991
+Z12 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z13 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 145
+R3
+Z14 8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/andg2.vhd
+Z15 F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/andg2.vhd
+l0
+Z16 L23 1
+VQ@<<<@nlJ=eiIl4BJDFzW2
+!s100 YT?bGzEmcFo:DlnoC^B4_0
+Z17 OL;C;2024.2;79
+32
+Z18 !s110 1743274475
+!i10b 1
+Z19 !s108 1743274475.000000
+Z20 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/andg2.vhd|
+Z21 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/andg2.vhd|
+!i113 0
+Z22 o-work work
+Z23 tExplicit 1 CvgOpt 0
+Adataflow
+R12
+R13
+DEx4 work 5 andg2 0 22 Q@<<<@nlJ=eiIl4BJDFzW2
+!i122 145
+l32
+Z24 L31 6
+VJVOzCk?IH:iJ5bCRU`CK13
+!s100 I`@Z@UBObS]<7m8bPgKUS1
+R17
+32
+R18
+!i10b 1
+R19
+R20
+R21
+!i113 0
+R22
+R23
+Ebarrel_shifter
+Z25 w1743269333
+Z26 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+R12
+R13
+!i122 146
+R3
+Z27 8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/barrel_shifter.vhd
+Z28 F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/barrel_shifter.vhd
+l0
+Z29 L20 1
+VoVeX^oXAB2nK17<RKc8_03
+!s100 WVkJDRNAB4e127Ij?1oSR0
+R17
+32
+R18
+!i10b 1
+R19
+Z30 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/barrel_shifter.vhd|
+Z31 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/barrel_shifter.vhd|
+!i113 0
+R22
+R23
+Astructural
+R26
+R12
+R13
+DEx4 work 14 barrel_shifter 0 22 oVeX^oXAB2nK17<RKc8_03
+!i122 146
+l84
+L28 139
+VVFEfzX3UDXfZ:@d_=ARY62
+!s100 13JliaW]0leD2mn]@E7MD0
+R17
+32
+R18
+!i10b 1
+R19
+R30
+R31
+!i113 0
+R22
+R23
+Efetch
+Z32 w1743275303
+Z33 DPx4 work 11 mux_package 0 22 7;8Y?d`7g`TFdPhZO82ka1
+R26
+R12
+R13
+!i122 164
+R3
+Z34 8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fetch.vhd
+Z35 F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fetch.vhd
+l0
+R29
+Vj=KTh6]E;WhBPYSZczDi92
+!s100 `EJIJ?3EjGZPZmbBI2[dk0
+R17
+32
+Z36 !s110 1743275311
+!i10b 1
+Z37 !s108 1743275311.000000
+Z38 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fetch.vhd|
+Z39 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fetch.vhd|
+!i113 0
+R22
+R23
+Amixed
+R33
+R26
+R12
+R13
+DEx4 work 5 fetch 0 22 j=KTh6]E;WhBPYSZczDi92
+!i122 164
+l80
+L32 137
+V`@A?SnM?8mSO_D3cA00Bf0
+!s100 cKS6I=i?Cg<DfoPD;ma303
+R17
+32
+R36
+!i10b 1
+R37
+R38
+R39
+!i113 0
+R22
+R23
+Efulladder
+R11
+R26
+R12
+R13
+!i122 148
+R3
+Z40 8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fulladder.vhd
+Z41 F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fulladder.vhd
+l0
+R16
+V?hmdR1LzUn]2S:jA>:^ge2
+!s100 kVc>^[B@S5V`8JShOf>L<3
+R17
+32
+R18
+!i10b 1
+R19
+Z42 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fulladder.vhd|
+Z43 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fulladder.vhd|
+!i113 0
+R22
+R23
+Astructural
+R26
+R12
+R13
+DEx4 work 9 fulladder 0 22 ?hmdR1LzUn]2S:jA>:^ge2
+!i122 148
+l57
+L31 58
+VYF@5T6>O:1S0DD]fI18=Z2
+!s100 lU@?^l1GfhLNjUBgdi_lZ3
+R17
+32
+R18
+!i10b 1
+R19
+R42
+R43
+!i113 0
+R22
+R23
+Einvg
+R11
+R12
+R13
+!i122 149
+R3
+Z44 8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/invg.vhd
+Z45 F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/invg.vhd
+l0
+R16
+VQ?6hb9ePk@>kZZ9k]hNSO3
+!s100 _XK?_^5z0Rm1<k12?;5R?2
+R17
+32
+R18
+!i10b 1
+R19
+Z46 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/invg.vhd|
+Z47 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/invg.vhd|
+!i113 0
+R22
+R23
+Adataflow
+R12
+R13
+DEx4 work 4 invg 0 22 Q?6hb9ePk@>kZZ9k]hNSO3
+!i122 149
+l31
+L30 6
+Vch>li:oKYZkCO5]GamViK1
+!s100 bk7I76o8e1LURdoZEQb8H0
+R17
+32
+R18
+!i10b 1
+R19
+R46
+R47
+!i113 0
+R22
+R23
+Emem
+R11
+R26
+R12
+R13
+!i122 150
+R3
+Z48 8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mem.vhd
+Z49 F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mem.vhd
+l0
+L8 1
+VzegDiVU0L6e3Q5M]C_M8[2
+!s100 O6z`=S=@icKU;WF@cQ>fM2
+R17
+32
+R18
+!i10b 1
+R19
+Z50 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mem.vhd|
+Z51 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mem.vhd|
+!i113 0
+R22
+R23
+Artl
+R26
+R12
+R13
+DEx4 work 3 mem 0 22 zegDiVU0L6e3Q5M]C_M8[2
+!i122 150
+l36
+L26 24
+VP=VQCffIDS5>kE^Dnn;KR2
+!s100 1?7AX[AM8>nc0X]R9AZF82
+R17
+32
+R18
+!i10b 1
+R19
+R50
+R51
+!i113 0
+R22
+R23
+Emux2t1
+Z52 w1741487914
+R26
+R12
+R13
+!i122 157
+R3
+Z53 8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/StructMux2t1.vhd
+Z54 F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/StructMux2t1.vhd
+l0
+R16
+V40ZjRD7_l<O5_`oEInjT[1
+!s100 J4:>Kkj3;d><FS:e:Fzmk2
+R17
+32
+R18
+!i10b 1
+R19
+Z55 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/StructMux2t1.vhd|
+Z56 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/StructMux2t1.vhd|
+!i113 0
+R22
+R23
+Astructural
+R26
+R12
+R13
+DEx4 work 6 mux2t1 0 22 40ZjRD7_l<O5_`oEInjT[1
+!i122 157
+l52
+L32 34
+VI[?bIfg1KeWFOe2Lhd]m30
+!s100 54NzS77>1mG=P0PijjNZK0
+R17
+32
+R18
+!i10b 1
+R19
+R55
+R56
+!i113 0
+R22
+R23
+Emux_2
+R11
+R33
+R26
+R12
+R13
+!i122 151
+R3
+Z57 8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mux_2.vhd
+Z58 F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mux_2.vhd
+l0
+Z59 L22 1
+VK4?bNPB`G085R=A:=BPlh2
+!s100 M?HkbACQ9jaMJ19?;4T<d0
+R17
+32
+R18
+!i10b 1
+R19
+Z60 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mux_2.vhd|
+Z61 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mux_2.vhd|
+!i113 0
+R22
+R23
+Adataflow
+R33
+R26
+R12
+R13
+DEx4 work 5 mux_2 0 22 K4?bNPB`G085R=A:=BPlh2
+!i122 151
+l31
+L28 6
+V`0Zm8R3ZLf5gaH>bA0lZ@1
+!s100 jLgUm6`:59nd^[`GojJ`K1
+R17
+32
+R18
+!i10b 1
+R19
+R60
+R61
+!i113 0
+R22
+R23
+Pmux_package
+R12
+R13
+!i122 159
+R11
+R3
+8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mux_package.vhd
+F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mux_package.vhd
+l0
+L4 6
+V7;8Y?d`7g`TFdPhZO82ka1
+!s100 `ZLbgjbgH5JZDoPiOc^U51
+R17
+32
+Z62 !s110 1743274477
+!i10b 1
+Z63 !s108 1743274477.000000
+!s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mux_package.vhd|
+!s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mux_package.vhd|
+!i113 0
+R22
+R23
+Eonebit32t1mux
+Z64 w1743093689
+R33
+R26
+R12
+R13
+!i122 152
+R3
+Z65 8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/onebit32t1mux.vhd
+Z66 F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/onebit32t1mux.vhd
+l0
+R59
+Vd>Zm5@bOaB=6I52N2oXim1
+!s100 K8_m1DDCJZClV]EZ;a`230
+R17
+32
+R18
+!i10b 1
+R19
+Z67 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/onebit32t1mux.vhd|
+Z68 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/onebit32t1mux.vhd|
+!i113 0
+R22
+R23
+Adataflow
+R33
+R26
+R12
+R13
+DEx4 work 13 onebit32t1mux 0 22 d>Zm5@bOaB=6I52N2oXim1
+!i122 152
+l31
+L28 40
+V]QQgd]ZTc3lj?K9[ez:ck2
+!s100 d67E<Q[1mPSiV>nX=<:=F2
+R17
+32
+R18
+!i10b 1
+R19
+R67
+R68
+!i113 0
+R22
+R23
+Eonecomp
+R11
+R26
+R12
+R13
+!i122 153
+R3
+Z69 8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/oneComp.vhd
+Z70 F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/oneComp.vhd
+l0
+R16
+VlfN7YeT`]7QPDbdYgnV6U1
+!s100 h[9P3SLW8a7a?U^I683HN2
+R17
+32
+R18
+!i10b 1
+R19
+Z71 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/oneComp.vhd|
+Z72 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/oneComp.vhd|
+!i113 0
+R22
+R23
+Astructural
+R26
+R12
+R13
+DEx4 work 7 onecomp 0 22 lfN7YeT`]7QPDbdYgnV6U1
+!i122 153
+l37
+L30 16
+VT06F:=j4ddQh`<k:W?Yac2
+!s100 I3ROf]3j8BFGCi_XIG30Z0
+R17
+32
+R18
+!i10b 1
+R19
+R71
+R72
+!i113 0
+R22
+R23
+Eorg2
+R11
+R12
+R13
+!i122 154
+R3
+Z73 8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/org2.vhd
+Z74 F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/org2.vhd
+l0
+R16
+V[C`FCj=kL0CTBYLlbjJzD3
+!s100 bGQ1F9eW^Q17OoL9h4g7z2
+R17
+32
+R18
+!i10b 1
+R19
+Z75 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/org2.vhd|
+Z76 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/org2.vhd|
+!i113 0
+R22
+R23
+Adataflow
+R12
+R13
+DEx4 work 4 org2 0 22 [C`FCj=kL0CTBYLlbjJzD3
+!i122 154
+l32
+R24
+VNHGn>Kh:]BEh4o]ImiG<d3
+!s100 h5_AzR3TdRA0a_K=dQ>mI2
+R17
+32
+R18
+!i10b 1
+R19
+R75
+R76
+!i113 0
+R22
+R23
+Ereg_n
+R11
+R12
+R13
+!i122 155
+R3
+Z77 8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/reg_N.vhd
+Z78 F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/reg_N.vhd
+l0
+Z79 L18 1
+V9_[a=jdKhOe`@kY692SUI0
+!s100 P_GmDO8o@EH[CASNe3l5<1
+R17
+32
+R18
+!i10b 1
+R19
+Z80 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/reg_N.vhd|
+Z81 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/reg_N.vhd|
+!i113 0
+R22
+R23
+Amixed
+R12
+R13
+DEx4 work 5 reg_n 0 22 9_[a=jdKhOe`@kY692SUI0
+!i122 155
+l38
+L28 24
+V1Hb:ZA[MU=K8Tj@i[Za[Q0
+!s100 KFgQ3T0H8l1f5FWzhWFmU0
+R17
+32
+R18
+!i10b 1
+R19
+R80
+R81
+!i113 0
+R22
+R23
+Erippleadder
+R11
+R26
+R12
+R13
+!i122 156
+R3
+Z82 8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/rippleadder.vhd
+Z83 F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/rippleadder.vhd
+l0
+R16
+Vbn36UieF?@16NCBOCmiPj2
+!s100 1XUM>]>8zn8CBgUPmD8aJ1
+R17
+32
+R18
+!i10b 1
+R19
+Z84 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/rippleadder.vhd|
+Z85 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/rippleadder.vhd|
+!i113 0
+R22
+R23
+Astructural
+R26
+R12
+R13
+DEx4 work 11 rippleadder 0 22 bn36UieF?@16NCBOCmiPj2
+!i122 156
+l43
+L32 40
+VLAzno^;kN=dRYHzo7a:I^0
+!s100 VWKN=65k4WF^52lVfPh790
+R17
+32
+R18
+!i10b 1
+R19
+R84
+R85
+!i113 0
+R22
+R23
+Etb_fetch
+R11
+R12
+R13
+!i122 158
+R3
+Z86 8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/tb_fetch.vhd
+Z87 F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/tb_fetch.vhd
+l0
+R79
+VTXkQg4I[mFDM3QU0PN`K22
+!s100 8@[?mkaZWZ33cVa]HQZfB0
+R17
+32
+R18
+!i10b 1
+R19
+Z88 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/tb_fetch.vhd|
+Z89 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/tb_fetch.vhd|
+!i113 0
+R22
+R23
+Abehavior
+R12
+R13
+DEx4 work 8 tb_fetch 0 22 TXkQg4I[mFDM3QU0PN`K22
+!i122 158
+l48
+L24 104
+V^0SC:ZWKjPTP^;>f>cMWK1
+!s100 <`1C@RZJBl:_gWmTcR5zF1
+R17
+32
+R18
+!i10b 1
+R19
+R88
+R89
+!i113 0
+R22
+R23
+Exorg2
+R11
+R12
+R13
+!i122 160
+R3
+Z90 8/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/xorg2.vhd
+Z91 F/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/xorg2.vhd
+l0
+R16
+V;hb`C0MKik;h36`3`SzM60
+!s100 [hI[mXFH4_j16U;>U1Lfn2
+R17
+32
+R62
+!i10b 1
+R63
+Z92 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/xorg2.vhd|
+Z93 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/xorg2.vhd|
+!i113 0
+R22
+R23
+Adataflow
+R12
+R13
+DEx4 work 5 xorg2 0 22 ;hb`C0MKik;h36`3`SzM60
+!i122 160
+l32
+R24
+VbmLohbkYjJQ`?EHUY>LoL1
+!s100 Z6[FAPS4fBLB`F?OO<AY72
+R17
+32
+R62
+!i10b 1
+R63
+R92
+R93
+!i113 0
+R22
+R23

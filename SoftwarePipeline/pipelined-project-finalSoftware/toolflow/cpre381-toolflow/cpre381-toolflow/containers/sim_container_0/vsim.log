@@ -1,0 +1,131 @@
+Reading pref.tcl
+
+# 2024.2
+
+# vsim -postsimdataflow -debugdb -c -voptargs=""+acc"" tb -do "modelsim_framework.do" -gOUTPUT_TRACE=ms.trace 
+# Start time: 11:59:31 on Mar 30,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_textio(body)
+# Loading std.env(body)
+# Loading work.tb(mixed)#1
+# Loading work.mips_types(body)
+# Loading work.mips_processor(structure)#1
+# Loading ieee.numeric_std(body)
+# Loading work.mem(rtl)#1
+# Loading work.reg_n(mixed)#1
+# Loading work.dffg(mixed)#1
+# Loading work.mux_package
+# Loading work.fetch(mixed)#1
+# Loading work.rippleadder(structural)#1
+# Loading work.fulladder(structural)#1
+# Loading work.xorg2(dataflow)#1
+# Loading work.invg(dataflow)#1
+# Loading work.andg2(dataflow)#1
+# Loading work.org2(dataflow)#1
+# Loading work.barrel_shifter(structural)#1
+# Loading work.onebit32t1mux(dataflow)#1
+# Loading work.mux2t1(structural)#1
+# Loading work.mux_2(dataflow)#1
+# Loading work.mux2t1_5(structural)#1
+# Loading work.reg_file(mixed)#1
+# Loading work.five_decoder(dataflow)#1
+# Loading work.mux32(dataflow)#1
+# Loading work.control_unit(dataflow)#1
+# Loading work.extender(behavior)#1
+# Loading work.alu_control_unit(dataflow)#1
+# Loading work.mux2t1_n(structural)#1
+# Loading work.alu(mixed)#1
+# Loading work.addsub(structural)#1
+# Loading work.onecomp(structural)#1
+# Loading work.mux_4(dataflow)#1
+# Loading work.barrel_shifter(structural)#2
+# Loading work.mux_8(dataflow)#1
+# ** Note: (vsim-8716) Reusing existing debug database vsim.dbg.
+# do modelsim_framework.do
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb/MyMips/aluUnit/G_MUX
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb/MyMips/aluUnit/G_MUX_4
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb/MyMips/registerFile/Rt_Mux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb/MyMips/registerFile/Rs_Mux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb/MyMips/fetchUnit/firstMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb/MyMips/DMem
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb/MyMips/IMem
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 1  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 1  Instance: /tb/MyMips/fetchUnit/firstMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 2  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 3  Instance: /tb/MyMips/DMem
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 3  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 7  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 7  Instance: /tb/MyMips/DMem
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 9  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 5 ns  Iteration: 8  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 5 ns  Iteration: 9  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 5 ns  Iteration: 10  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 40 ns  Iteration: 8  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 40 ns  Iteration: 10  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 40 ns  Iteration: 12  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 60 ns  Iteration: 8  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 60 ns  Iteration: 10  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 60 ns  Iteration: 12  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 80 ns  Iteration: 8  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 80 ns  Iteration: 10  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 80 ns  Iteration: 12  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 100 ns  Iteration: 8  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 100 ns  Iteration: 10  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 100 ns  Iteration: 12  Instance: /tb/MyMips/fetchUnit/finalMux
+# ** Note: Data structure takes 62413896 bytes of memory
+#          Process time 0.04 seconds
+#          stop
+#    Time: 120 ns  Iteration: 1  Instance: /tb
+# Break in Process P_DUMP_STATE at /home/tjdjakl/cpre381/singlecyclemips/toolflow/cpre381-toolflow/cpre381-toolflow/internal/testpy/tb.vhd line 150
+# Stopped at /home/tjdjakl/cpre381/singlecyclemips/toolflow/cpre381-toolflow/cpre381-toolflow/internal/testpy/tb.vhd line 150
+# End time: 11:59:31 on Mar 30,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 30
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.

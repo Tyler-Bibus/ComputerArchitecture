@@ -1,0 +1,495 @@
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/andg2.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:35 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/andg2.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity andg2
+# -- Compiling architecture dataflow of andg2
+# End time: 13:54:35 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/barrel_shifter.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:35 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/barrel_shifter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity barrel_shifter
+# -- Compiling architecture structural of barrel_shifter
+# End time: 13:54:35 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fetch.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:35 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fetch.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity fetch
+# -- Compiling architecture mixed of fetch
+# End time: 13:54:35 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fulladder.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:35 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fulladder.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity fulladder
+# -- Compiling architecture structural of fulladder
+# End time: 13:54:35 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/invg.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:35 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/invg.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity invg
+# -- Compiling architecture dataflow of invg
+# End time: 13:54:35 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mem.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:35 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mem.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity mem
+# -- Compiling architecture rtl of mem
+# End time: 13:54:35 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mux_2.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:35 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mux_2.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity mux_2
+# -- Compiling architecture dataflow of mux_2
+# End time: 13:54:35 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/onebit32t1mux.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:35 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/onebit32t1mux.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity onebit32t1mux
+# -- Compiling architecture dataflow of onebit32t1mux
+# End time: 13:54:35 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/oneComp.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:35 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/oneComp.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity onecomp
+# -- Compiling architecture structural of onecomp
+# End time: 13:54:35 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/org2.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:35 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/org2.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity org2
+# -- Compiling architecture dataflow of org2
+# End time: 13:54:35 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/reg_N.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:35 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/reg_N.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity reg_N
+# -- Compiling architecture mixed of reg_N
+# End time: 13:54:35 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/rippleadder.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:35 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/rippleadder.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity rippleadder
+# -- Compiling architecture structural of rippleadder
+# End time: 13:54:35 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/StructMux2t1.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:35 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/StructMux2t1.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity mux2t1
+# -- Compiling architecture structural of mux2t1
+# End time: 13:54:35 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/tb_fetch.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:35 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/tb_fetch.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity tb_fetch
+# -- Compiling architecture behavior of tb_fetch
+# End time: 13:54:35 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mux_package.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:37 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/mux_package.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling package mux_package
+# End time: 13:54:37 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/xorg2.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:54:37 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/xorg2.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity xorg2
+# -- Compiling architecture dataflow of xorg2
+# End time: 13:54:37 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim work.tb_fetch -voptargs=+acc
+# vsim work.tb_fetch -voptargs="+acc" 
+# Start time: 13:54:49 on Mar 29,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.tb_fetch(behavior)#1
+# Loading ieee.numeric_std(body)
+# Loading work.mux_package
+# Loading work.fetch(mixed)#1
+# Loading work.rippleadder(structural)#1
+# Loading work.fulladder(structural)#1
+# Loading work.xorg2(dataflow)#1
+# Loading work.invg(dataflow)#1
+# Loading work.andg2(dataflow)#1
+# Loading work.org2(dataflow)#1
+# Loading work.barrel_shifter(structural)#1
+# Loading work.onebit32t1mux(dataflow)#1
+# Loading work.mux2t1(structural)#1
+# Loading work.mux_2(dataflow)#1
+add wave -position insertpoint  \
+sim:/tb_fetch/s_RST \
+sim:/tb_fetch/s_PC \
+sim:/tb_fetch/s_next_PC \
+sim:/tb_fetch/s_init_jump_address \
+sim:/tb_fetch/s_control_jump \
+sim:/tb_fetch/s_control_branch \
+sim:/tb_fetch/s_CLK \
+sim:/tb_fetch/s_alu_zero \
+sim:/tb_fetch/s_32_immediate
+run 1200
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fetch/DUT/firstMux
+run 1200
+run 1200
+add wave -position insertpoint  \
+sim:/tb_fetch/DUT/jumpShifter/o_data_out
+add wave -position insertpoint  \
+sim:/tb_fetch/DUT/internal_shifted_branch \
+sim:/tb_fetch/DUT/internal_second_mux_inputs \
+sim:/tb_fetch/DUT/internal_PCplus4 \
+sim:/tb_fetch/DUT/internal_jump_control \
+sim:/tb_fetch/DUT/internal_jump_address \
+sim:/tb_fetch/DUT/internal_first_mux_select \
+sim:/tb_fetch/DUT/internal_first_mux_out \
+sim:/tb_fetch/DUT/internal_first_mux_inputs \
+sim:/tb_fetch/DUT/internal_branch_address
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+run
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fetch/DUT/firstMux
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fetch.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 13:59:56 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fetch.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity fetch
+# -- Compiling architecture mixed of fetch
+# End time: 13:59:56 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.tb_fetch(behavior)#1
+# Loading ieee.numeric_std(body)
+# Loading work.mux_package
+# Loading work.fetch(mixed)#1
+# Loading work.rippleadder(structural)#1
+# Loading work.fulladder(structural)#1
+# Loading work.xorg2(dataflow)#1
+# Loading work.invg(dataflow)#1
+# Loading work.andg2(dataflow)#1
+# Loading work.org2(dataflow)#1
+# Loading work.barrel_shifter(structural)#1
+# Loading work.onebit32t1mux(dataflow)#1
+# Loading work.mux2t1(structural)#1
+# Loading work.mux_2(dataflow)#1
+run
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fetch/DUT/firstMux
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+add wave -position insertpoint  \
+sim:/tb_fetch/DUT/jumpShifter/s_data_in_rev
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+run
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fetch/DUT/firstMux
+run
+run
+run
+run
+run
+run
+run
+run
+run
+add wave -position insertpoint  \
+sim:/tb_fetch/DUT/jumpShifter/i_data_in
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+run
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fetch/DUT/firstMux
+run
+run
+run
+run
+run
+run
+run
+run
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fetch.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 14:05:57 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fetch.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity fetch
+# -- Compiling architecture mixed of fetch
+# End time: 14:05:57 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.tb_fetch(behavior)#1
+# Loading ieee.numeric_std(body)
+# Loading work.mux_package
+# Loading work.fetch(mixed)#1
+# Loading work.rippleadder(structural)#1
+# Loading work.fulladder(structural)#1
+# Loading work.xorg2(dataflow)#1
+# Loading work.invg(dataflow)#1
+# Loading work.andg2(dataflow)#1
+# Loading work.org2(dataflow)#1
+# Loading work.barrel_shifter(structural)#1
+# Loading work.onebit32t1mux(dataflow)#1
+# Loading work.mux2t1(structural)#1
+# Loading work.mux_2(dataflow)#1
+run
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fetch/DUT/firstMux
+run
+run
+run
+run
+run
+run
+run
+run
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fetch.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 14:07:14 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fetch.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity fetch
+# -- Compiling architecture mixed of fetch
+# End time: 14:07:14 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.tb_fetch(behavior)#1
+# Loading ieee.numeric_std(body)
+# Loading work.mux_package
+# Loading work.fetch(mixed)#1
+# Loading work.rippleadder(structural)#1
+# Loading work.fulladder(structural)#1
+# Loading work.xorg2(dataflow)#1
+# Loading work.invg(dataflow)#1
+# Loading work.andg2(dataflow)#1
+# Loading work.org2(dataflow)#1
+# Loading work.barrel_shifter(structural)#1
+# Loading work.onebit32t1mux(dataflow)#1
+# Loading work.mux2t1(structural)#1
+# Loading work.mux_2(dataflow)#1
+run
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fetch/DUT/firstMux
+run
+run
+run
+run
+run
+run
+run
+run
+# Load canceled
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fetch.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 14:08:31 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic/fetch.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity fetch
+# -- Compiling architecture mixed of fetch
+# End time: 14:08:31 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.tb_fetch(behavior)#1
+# Loading ieee.numeric_std(body)
+# Loading work.mux_package
+# Loading work.fetch(mixed)#1
+# Loading work.rippleadder(structural)#1
+# Loading work.fulladder(structural)#1
+# Loading work.xorg2(dataflow)#1
+# Loading work.invg(dataflow)#1
+# Loading work.andg2(dataflow)#1
+# Loading work.org2(dataflow)#1
+# Loading work.barrel_shifter(structural)#1
+# Loading work.onebit32t1mux(dataflow)#1
+# Loading work.mux2t1(structural)#1
+# Loading work.mux_2(dataflow)#1
+run
+# ** Warning: NUMERIC_STD.TO_INTEGER: metavalue detected, returning 0
+#    Time: 0 ns  Iteration: 0  Instance: /tb_fetch/DUT/firstMux
+run
+run
+run
+run
+run
+run
+run
+run
+run
+# End time: 14:08:46 on Mar 29,2025, Elapsed time: 0:13:57
+# Errors: 0, Warnings: 2

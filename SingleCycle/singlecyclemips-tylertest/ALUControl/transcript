@@ -1,0 +1,364 @@
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+vlib work
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:37:35 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# ** Error: (vcom-11) Could not find work.mux_package.
+# ** Error (suppressible): /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd(23): (vcom-1195) Cannot find expanded name "work.mux_package".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd(23): Unknown expanded name.
+# ** Note: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd(25): VHDL Compiler exiting
+# End time: 22:37:35 on Mar 08,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:38:12 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity alu_control_unit
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd(33): Labels do not match: 'alu_control_unit' and 'control_unit'.
+# ** Note: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd(33): VHDL Compiler exiting
+# End time: 22:38:13 on Mar 08,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:38:43 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity alu_control_unit
+# -- Compiling architecture dataflow of alu_control_unit
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd(151): near "100011": (vcom-1576) expecting ')'.
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd(151): near ")": (vcom-1203) String literal is not terminated with the " character.
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd(176): near "end": (vcom-1576) expecting ';'.
+# End time: 22:38:43 on Mar 08,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:40:37 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity alu_control_unit
+# -- Compiling architecture dataflow of alu_control_unit
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd(162): near "else": syntax error
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd(176): near "end": (vcom-1576) expecting ';'.
+# End time: 22:40:37 on Mar 08,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:40:58 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity alu_control_unit
+# -- Compiling architecture dataflow of alu_control_unit
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd(162): near "else": syntax error
+# ** Note: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd(176): VHDL Compiler exiting
+# End time: 22:40:58 on Mar 08,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:41:22 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity alu_control_unit
+# -- Compiling architecture dataflow of alu_control_unit
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd(166): near "else": syntax error
+# ** Note: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd(176): VHDL Compiler exiting
+# End time: 22:41:22 on Mar 08,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:41:39 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity alu_control_unit
+# -- Compiling architecture dataflow of alu_control_unit
+# End time: 22:41:39 on Mar 08,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:51:50 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity tb_control_unit
+# -- Compiling architecture structural of tb_control_unit
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd(41): near "s_funct": (vcom-1576) expecting BEGIN.
+# ** Note: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd(41): VHDL Compiler exiting
+# End time: 22:51:50 on Mar 08,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:52:27 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity tb_control_unit
+# -- Compiling architecture structural of tb_control_unit
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd(49): near "begin": (vcom-1576) expecting ';'.
+# ** Note: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd(60): VHDL Compiler exiting
+# End time: 22:52:27 on Mar 08,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:52:42 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity tb_control_unit
+# -- Compiling architecture structural of tb_control_unit
+# End time: 22:52:42 on Mar 08,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -vopt work.tb_control_unit
+# vsim -vopt work.tb_control_unit 
+# Start time: 22:52:48 on Mar 08,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.tb_control_unit(structural)#1
+quit -sim
+# End time: 22:53:05 on Mar 08,2025, Elapsed time: 0:00:17
+# Errors: 0, Warnings: 0
+vsim -vopt work.tb_control_unit -voptargs=+acc
+# vsim -vopt work.tb_control_unit -voptargs="+acc" 
+# Start time: 22:53:20 on Mar 08,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.tb_control_unit(structural)#1
+# Loading ieee.numeric_std(body)
+# Loading work.alu_control_unit(dataflow)#1
+add wave -position insertpoint  \
+sim:/tb_control_unit/s_ShiftDir \
+sim:/tb_control_unit/s_ShiftArith \
+sim:/tb_control_unit/s_Sel \
+sim:/tb_control_unit/s_OverflowEn
+add wave -position insertpoint  \
+sim:/tb_control_unit/s_AddSub
+run 200
+run 800
+run 800
+add wave -position insertpoint  \
+sim:/tb_control_unit/s_ALUOp
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt1
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+add wave -position insertpoint  \
+sim:/tb_control_unit/s_funct
+run 1200
+quit -sim
+# End time: 22:56:48 on Mar 08,2025, Elapsed time: 0:03:28
+# Errors: 0, Warnings: 1
+vcom -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:56:51 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity tb_control_unit
+# -- Compiling architecture structural of tb_control_unit
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd(58): near "o_OverflowEn": (vcom-1576) expecting ',' or ')'.
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd(61): Statement cannot be labeled.
+# ** Note: /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd(83): VHDL Compiler exiting
+# End time: 22:56:51 on Mar 08,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# /usr/local/mentor/questasim/linux_x86_64/vcom failed.
+vcom -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:57:05 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity tb_control_unit
+# -- Compiling architecture structural of tb_control_unit
+# End time: 22:57:05 on Mar 08,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:57:08 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity alu_control_unit
+# -- Compiling architecture dataflow of alu_control_unit
+# End time: 22:57:08 on Mar 08,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -vopt work.tb_control_unit
+# vsim -vopt work.tb_control_unit 
+# Start time: 22:57:10 on Mar 08,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.tb_control_unit(structural)#1
+quit -sim
+# End time: 22:57:18 on Mar 08,2025, Elapsed time: 0:00:08
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:57:34 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity tb_control_unit
+# -- Compiling architecture structural of tb_control_unit
+# End time: 22:57:34 on Mar 08,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -vopt work.tb_control_unit -voptargs=+acc
+# vsim -vopt work.tb_control_unit -voptargs="+acc" 
+# Start time: 22:58:01 on Mar 08,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.tb_control_unit(structural)#1
+# Loading ieee.numeric_std(body)
+# Loading work.alu_control_unit(dataflow)#1
+add wave -position insertpoint  \
+sim:/tb_control_unit/s_ShiftDir \
+sim:/tb_control_unit/s_ShiftArith \
+sim:/tb_control_unit/s_Sel \
+sim:/tb_control_unit/s_OverflowEn \
+sim:/tb_control_unit/s_funct \
+sim:/tb_control_unit/s_ALUOp \
+sim:/tb_control_unit/s_AddSub
+run 1200
+quit -sim
+# End time: 22:58:53 on Mar 08,2025, Elapsed time: 0:00:52
+# Errors: 0, Warnings: 1
+vcom -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:58:57 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity alu_control_unit
+# -- Compiling architecture dataflow of alu_control_unit
+# End time: 22:58:57 on Mar 08,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:59:00 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity tb_control_unit
+# -- Compiling architecture structural of tb_control_unit
+# End time: 22:59:00 on Mar 08,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -vopt -voptargs=+acc work.tb_control_unit
+# vsim -vopt -voptargs="+acc" work.tb_control_unit 
+# Start time: 22:59:08 on Mar 08,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.tb_control_unit(structural)#1
+# Loading ieee.numeric_std(body)
+# Loading work.alu_control_unit(dataflow)#1
+add wave -position insertpoint  \
+sim:/tb_control_unit/s_ShiftDir \
+sim:/tb_control_unit/s_ShiftArith \
+sim:/tb_control_unit/s_Sel \
+sim:/tb_control_unit/s_OverflowEn \
+sim:/tb_control_unit/s_funct \
+sim:/tb_control_unit/s_ALUOp \
+sim:/tb_control_unit/s_AddSub
+run 1200
+quit -sim
+# End time: 23:13:06 on Mar 08,2025, Elapsed time: 0:13:58
+# Errors: 0, Warnings: 1
+vcom -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 23:13:09 on Mar 08,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity tb_control_unit
+# -- Compiling architecture structural of tb_control_unit
+# End time: 23:13:10 on Mar 08,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vsim -vopt -voptargs=+acc work.tb_control_unit
+# vsim -vopt -voptargs="+acc" work.tb_control_unit 
+# Start time: 23:13:15 on Mar 08,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.tb_control_unit(structural)#1
+# Loading ieee.numeric_std(body)
+# Loading work.alu_control_unit(dataflow)#1
+add wave -position insertpoint  \
+sim:/tb_control_unit/s_ShiftDir \
+sim:/tb_control_unit/s_ShiftArith \
+sim:/tb_control_unit/s_Sel \
+sim:/tb_control_unit/s_OverflowEn \
+sim:/tb_control_unit/s_funct \
+sim:/tb_control_unit/s_ALUOp \
+sim:/tb_control_unit/s_AddSub
+run 1200
+run 1200
+run 200
+run 200
+run 200
+# End time: 23:30:05 on Mar 08,2025, Elapsed time: 0:16:50
+# Errors: 0, Warnings: 1

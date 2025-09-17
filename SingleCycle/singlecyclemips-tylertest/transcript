@@ -1,0 +1,64 @@
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+vsim work.tb_barrel_shifter -voptargs=+acc
+# vsim work.tb_barrel_shifter -voptargs="+acc" 
+# Start time: 11:35:15 on Mar 28,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt2
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.tb_barrel_shifter(structural)#1
+# Loading work.mux_package
+# Loading work.barrel_shifter(structural)#1
+# Loading work.onebit32t1mux(dataflow)#1
+# Loading work.mux2t1(structural)#1
+# Loading work.invg(dataflow)#1
+# Loading work.andg2(dataflow)#1
+# Loading work.org2(dataflow)#1
+add wave -position insertpoint sim:/tb_barrel_shifter/DUT/*
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+add wave -position insertpoint sim:/tb_barrel_shifter/DUT/*
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/singlecyclemips/BarrelShifter/tb_barrel_shifter.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:37:45 on Mar 28,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/singlecyclemips/BarrelShifter/tb_barrel_shifter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity tb_barrel_shifter
+# -- Compiling architecture structural of tb_barrel_shifter
+# End time: 11:37:45 on Mar 28,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+restart
+# ** Note: (vsim-8009) Loading existing optimized design _opt2
+run
+run
+run
+run
+run
+run
+run
+run

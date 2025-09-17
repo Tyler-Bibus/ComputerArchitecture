@@ -1,0 +1,805 @@
+m255
+K4
+z2
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+R0
+R1
+Z2 !s12c _opt1
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+!s11e vcom 2024.2 2024.05, May 20 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z3 d/home/tbibus/CprE381/Project1/singlecyclemips/ALU
+T_opt
+!s110 1743291721
+VnARomnXRnjh9F]XGaF`JJ0
+Z4 04 6 8 work tb_alu behavior 1
+=2-7486e22835a6-67e88548-d0bd0-660a
+R1
+Z5 !s12f OEM100
+Z6 !s12b OEM100
+Z7 !s124 OEM100
+Z8 !s135 nogc
+o-quiet -auto_acc_if_foreign -work work +acc
+Z9 tCvgOpt 0
+n@_opt
+Z10 OL;O;2024.2;79
+T_opt1
+!s110 1742491432
+VKFmJ^B:?47XZ1:U8UFa620
+R4
+=1-0050569b11d0-67dc4f28-977c3-4b07
+R1
+R5
+R6
+R7
+R8
+o-quiet -auto_acc_if_foreign -work work
+R9
+n@_opt1
+R10
+R3
+Eaddsub
+Z11 w1743087541
+Z12 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z13 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z14 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 222
+R3
+Z15 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/addsub.vhd
+Z16 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/addsub.vhd
+l0
+Z17 L23 1
+VUXc=bgnoKbbi><`Fg3LkH3
+!s100 @fHebFFVY?7WPCh9VTj<:2
+Z18 OL;C;2024.2;79
+32
+Z19 !s110 1743269452
+!i10b 1
+Z20 !s108 1743269452.000000
+Z21 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/addsub.vhd|
+Z22 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/addsub.vhd|
+!i113 0
+Z23 o-work work
+Z24 tExplicit 1 CvgOpt 0
+Astructural
+R12
+R13
+R14
+DEx4 work 6 addsub 0 22 UXc=bgnoKbbi><`Fg3LkH3
+!i122 222
+l59
+L32 49
+Vg<W8I9l8]O7TD[b>50m2<0
+!s100 UQKgO88Rma[Fh:m>Sjk;02
+R18
+32
+R19
+!i10b 1
+R20
+R21
+R22
+!i113 0
+R23
+R24
+Ealu
+Z25 w1743269947
+Z26 DPx4 work 11 mux_package 0 22 M2F6_482^Xg5?BX=cD42B1
+R12
+R13
+R14
+!i122 243
+R3
+Z27 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/alu.vhd
+Z28 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/alu.vhd
+l0
+Z29 L21 1
+VWG8cjngSn<ZgNX^7D:O8I1
+!s100 _TA8VRZTzTZD:gSbO9`lF1
+R18
+32
+Z30 !s110 1743269955
+!i10b 1
+Z31 !s108 1743269955.000000
+Z32 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/alu.vhd|
+Z33 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/alu.vhd|
+!i113 0
+R23
+R24
+Amixed
+R26
+R12
+R13
+R14
+DEx4 work 3 alu 0 22 WG8cjngSn<ZgNX^7D:O8I1
+!i122 243
+l125
+L37 191
+VM@RJEX[eDOYOc@oaGzVfL1
+!s100 =H8WD_nKk^>aM?aV0bzN73
+R18
+32
+R30
+!i10b 1
+R31
+R32
+R33
+!i113 0
+R23
+R24
+Eandg2
+Z34 w1741487914
+R13
+R14
+!i122 224
+R3
+Z35 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/andg2.vhd
+Z36 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/andg2.vhd
+l0
+R17
+VQ@<<<@nlJ=eiIl4BJDFzW2
+!s100 YT?bGzEmcFo:DlnoC^B4_0
+R18
+32
+R19
+!i10b 1
+R20
+Z37 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/andg2.vhd|
+Z38 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/andg2.vhd|
+!i113 0
+R23
+R24
+Adataflow
+R13
+R14
+DEx4 work 5 andg2 0 22 Q@<<<@nlJ=eiIl4BJDFzW2
+!i122 224
+l32
+Z39 L31 6
+VJVOzCk?IH:iJ5bCRU`CK13
+!s100 I`@Z@UBObS]<7m8bPgKUS1
+R18
+32
+R19
+!i10b 1
+R20
+R37
+R38
+!i113 0
+R23
+R24
+Ebarrel_shifter
+Z40 w1743269431
+R12
+R13
+R14
+!i122 225
+R3
+Z41 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/barrel_shifter.vhd
+Z42 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/barrel_shifter.vhd
+l0
+L20 1
+VoVeX^oXAB2nK17<RKc8_03
+!s100 WVkJDRNAB4e127Ij?1oSR0
+R18
+32
+R19
+!i10b 1
+R20
+Z43 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/barrel_shifter.vhd|
+Z44 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/barrel_shifter.vhd|
+!i113 0
+R23
+R24
+Astructural
+R12
+R13
+R14
+DEx4 work 14 barrel_shifter 0 22 oVeX^oXAB2nK17<RKc8_03
+!i122 225
+l84
+L28 139
+VVFEfzX3UDXfZ:@d_=ARY62
+!s100 13JliaW]0leD2mn]@E7MD0
+R18
+32
+R19
+!i10b 1
+R20
+R43
+R44
+!i113 0
+R23
+R24
+Efulladder
+R34
+R12
+R13
+R14
+!i122 226
+R3
+Z45 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/fulladder.vhd
+Z46 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/fulladder.vhd
+l0
+R17
+V?hmdR1LzUn]2S:jA>:^ge2
+!s100 kVc>^[B@S5V`8JShOf>L<3
+R18
+32
+R19
+!i10b 1
+R20
+Z47 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/fulladder.vhd|
+Z48 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/fulladder.vhd|
+!i113 0
+R23
+R24
+Astructural
+R12
+R13
+R14
+DEx4 work 9 fulladder 0 22 ?hmdR1LzUn]2S:jA>:^ge2
+!i122 226
+l57
+L31 58
+VkQm:3[FQ5DLTJ?6Q25TEl2
+!s100 m82h:g`m@XHI3:5_^jUJU3
+R18
+32
+R19
+!i10b 1
+R20
+R47
+R48
+!i113 0
+R23
+R24
+Einvg
+R34
+R13
+R14
+!i122 227
+R3
+Z49 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/invg.vhd
+Z50 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/invg.vhd
+l0
+R17
+VQ?6hb9ePk@>kZZ9k]hNSO3
+!s100 _XK?_^5z0Rm1<k12?;5R?2
+R18
+32
+R19
+!i10b 1
+R20
+Z51 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/invg.vhd|
+Z52 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/invg.vhd|
+!i113 0
+R23
+R24
+Adataflow
+R13
+R14
+DEx4 work 4 invg 0 22 Q?6hb9ePk@>kZZ9k]hNSO3
+!i122 227
+l31
+L30 6
+Vch>li:oKYZkCO5]GamViK1
+!s100 bk7I76o8e1LURdoZEQb8H0
+R18
+32
+R19
+!i10b 1
+R20
+R51
+R52
+!i113 0
+R23
+R24
+Emux2t1
+R11
+R12
+R13
+R14
+!i122 239
+R3
+Z53 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/StructMux2t1.vhd
+Z54 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/StructMux2t1.vhd
+l0
+R17
+V40ZjRD7_l<O5_`oEInjT[1
+!s100 J4:>Kkj3;d><FS:e:Fzmk2
+R18
+32
+Z55 !s110 1743269456
+!i10b 1
+Z56 !s108 1743269456.000000
+Z57 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/StructMux2t1.vhd|
+Z58 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/StructMux2t1.vhd|
+!i113 0
+R23
+R24
+Astructural
+R12
+R13
+R14
+DEx4 work 6 mux2t1 0 22 40ZjRD7_l<O5_`oEInjT[1
+!i122 239
+l52
+L32 34
+VI[?bIfg1KeWFOe2Lhd]m30
+!s100 54NzS77>1mG=P0PijjNZK0
+R18
+32
+R55
+!i10b 1
+R56
+R57
+R58
+!i113 0
+R23
+R24
+Emux2t1_n
+R11
+R13
+R14
+!i122 228
+R3
+Z59 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux2t1_N.vhd
+Z60 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux2t1_N.vhd
+l0
+R29
+VFY=Tc@WO1TP4Z42>dBMei3
+!s100 BKZeKCAB2i6lge3>7TA3d3
+R18
+32
+R19
+!i10b 1
+R20
+Z61 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux2t1_N.vhd|
+Z62 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux2t1_N.vhd|
+!i113 0
+R23
+R24
+Astructural
+R13
+R14
+DEx4 work 8 mux2t1_n 0 22 FY=Tc@WO1TP4Z42>dBMei3
+!i122 228
+l39
+L30 21
+V42CUQBzm6g@LDm29Dc=NM3
+!s100 W>5MMWO2LBg`K8[P>h>Ye1
+R18
+32
+R19
+!i10b 1
+R20
+R61
+R62
+!i113 0
+R23
+R24
+Emux_32
+Z63 w1742487991
+R26
+R12
+R13
+R14
+!i122 238
+R3
+Z64 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_32.vhd
+Z65 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_32.vhd
+l0
+Z66 L22 1
+V=S4MBa:5fW>a@fdEUJ<h82
+!s100 eOY]5BP8WU>P0K;h62^KL2
+R18
+32
+R55
+!i10b 1
+R56
+Z67 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_32.vhd|
+Z68 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_32.vhd|
+!i113 0
+R23
+R24
+Adataflow
+R26
+R12
+R13
+R14
+DEx4 work 6 mux_32 0 22 =S4MBa:5fW>a@fdEUJ<h82
+!i122 238
+l31
+Z69 L28 6
+V_eRRDL?R7b:ElaiVV3GJK0
+!s100 meg:4A;h==EFJHJ;f1kP91
+R18
+32
+R55
+!i10b 1
+R56
+R67
+R68
+!i113 0
+R23
+R24
+Emux_4
+Z70 w1741498483
+R26
+R12
+R13
+R14
+!i122 236
+R3
+Z71 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_4.vhd
+Z72 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_4.vhd
+l0
+R66
+Vc<07A5le[6UFKl1Rg2HkP2
+!s100 bOn7P_oAQc@lAL1[k0a=:1
+R18
+32
+R55
+!i10b 1
+R56
+Z73 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_4.vhd|
+Z74 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_4.vhd|
+!i113 0
+R23
+R24
+Adataflow
+R26
+R12
+R13
+R14
+DEx4 work 5 mux_4 0 22 c<07A5le[6UFKl1Rg2HkP2
+!i122 236
+l31
+R69
+Vf06ZWEEoa4NT99_NW6GoA1
+!s100 QCg2zdmcMhBf7ok^G00b83
+R18
+32
+R55
+!i10b 1
+R56
+R73
+R74
+!i113 0
+R23
+R24
+Emux_8
+Z75 w1741498478
+R26
+R12
+R13
+R14
+!i122 237
+R3
+Z76 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_8.vhd
+Z77 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_8.vhd
+l0
+R66
+VgBRgRk@6F@I?g6kcJ>cXR2
+!s100 Zg2=32C4HH>2Eo@NKARoF3
+R18
+32
+R55
+!i10b 1
+R56
+Z78 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_8.vhd|
+Z79 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_8.vhd|
+!i113 0
+R23
+R24
+Adataflow
+R26
+R12
+R13
+R14
+DEx4 work 5 mux_8 0 22 gBRgRk@6F@I?g6kcJ>cXR2
+!i122 237
+l31
+R69
+VPU`L1B8YbLR]Q=9TPL>kW3
+!s100 92m2WBNbaXnSkF2Pfe0gX1
+R18
+32
+R55
+!i10b 1
+R56
+R78
+R79
+!i113 0
+R23
+R24
+Pmux_package
+R13
+R14
+!i122 231
+R63
+R3
+8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_package.vhd
+F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_package.vhd
+l0
+L4 5
+VM2F6_482^Xg5?BX=cD42B1
+!s100 N1EK^z4[HML>:0CegfJRH0
+R18
+32
+Z80 !s110 1743269453
+!i10b 1
+R20
+!s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_package.vhd|
+!s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/mux_package.vhd|
+!i113 0
+R23
+R24
+Eonebit32t1mux
+Z81 w1743269444
+R12
+R13
+R14
+!i122 232
+R3
+Z82 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/onebit32t1mux.vhd
+Z83 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/onebit32t1mux.vhd
+l0
+R66
+V[PAWlUC]2g6V^4[OC0Nm:2
+!s100 WiLe1]BkK[Qzdz7A8H_ao2
+R18
+32
+R80
+!i10b 1
+Z84 !s108 1743269453.000000
+Z85 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/onebit32t1mux.vhd|
+Z86 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/onebit32t1mux.vhd|
+!i113 0
+R23
+R24
+Adataflow
+R12
+R13
+R14
+DEx4 work 13 onebit32t1mux 0 22 [PAWlUC]2g6V^4[OC0Nm:2
+!i122 232
+l31
+L28 40
+V]QQgd]ZTc3lj?K9[ez:ck2
+!s100 d67E<Q[1mPSiV>nX=<:=F2
+R18
+32
+R80
+!i10b 1
+R84
+R85
+R86
+!i113 0
+R23
+R24
+Eonecomp
+R11
+R12
+R13
+R14
+!i122 233
+R3
+Z87 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/oneComp.vhd
+Z88 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/oneComp.vhd
+l0
+R17
+VlfN7YeT`]7QPDbdYgnV6U1
+!s100 h[9P3SLW8a7a?U^I683HN2
+R18
+32
+R80
+!i10b 1
+R84
+Z89 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/oneComp.vhd|
+Z90 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/oneComp.vhd|
+!i113 0
+R23
+R24
+Astructural
+R12
+R13
+R14
+DEx4 work 7 onecomp 0 22 lfN7YeT`]7QPDbdYgnV6U1
+!i122 233
+l37
+L30 16
+VT06F:=j4ddQh`<k:W?Yac2
+!s100 I3ROf]3j8BFGCi_XIG30Z0
+R18
+32
+R80
+!i10b 1
+R84
+R89
+R90
+!i113 0
+R23
+R24
+Eorg2
+R34
+R13
+R14
+!i122 234
+R3
+Z91 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/org2.vhd
+Z92 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/org2.vhd
+l0
+R17
+V[C`FCj=kL0CTBYLlbjJzD3
+!s100 bGQ1F9eW^Q17OoL9h4g7z2
+R18
+32
+R80
+!i10b 1
+R84
+Z93 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/org2.vhd|
+Z94 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/org2.vhd|
+!i113 0
+R23
+R24
+Adataflow
+R13
+R14
+DEx4 work 4 org2 0 22 [C`FCj=kL0CTBYLlbjJzD3
+!i122 234
+l32
+R39
+VNHGn>Kh:]BEh4o]ImiG<d3
+!s100 h5_AzR3TdRA0a_K=dQ>mI2
+R18
+32
+R80
+!i10b 1
+R84
+R93
+R94
+!i113 0
+R23
+R24
+Erippleadder
+R34
+R12
+R13
+R14
+!i122 235
+R3
+Z95 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/rippleadder.vhd
+Z96 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/rippleadder.vhd
+l0
+R17
+Vbn36UieF?@16NCBOCmiPj2
+!s100 1XUM>]>8zn8CBgUPmD8aJ1
+R18
+32
+R80
+!i10b 1
+R84
+Z97 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/rippleadder.vhd|
+Z98 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/rippleadder.vhd|
+!i113 0
+R23
+R24
+Astructural
+R12
+R13
+R14
+DEx4 work 11 rippleadder 0 22 bn36UieF?@16NCBOCmiPj2
+!i122 235
+l43
+L32 40
+V@m]C1VCImm_2RR3KY[AEz0
+!s100 X0^MEgj<bJjR9TlZ]R===2
+R18
+32
+R80
+!i10b 1
+R84
+R97
+R98
+!i113 0
+R23
+R24
+Etb_alu
+Z99 w1743291704
+R13
+R14
+!i122 244
+R3
+Z100 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/tb_alu.vhd
+Z101 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/tb_alu.vhd
+l0
+L18 1
+V^>^eh=>hK<I`ICR>aJR8R0
+!s100 FE[_fLFZR5VPcS5CkBXOP2
+R18
+32
+Z102 !s110 1743291715
+!i10b 1
+Z103 !s108 1743291715.000000
+Z104 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/tb_alu.vhd|
+Z105 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/tb_alu.vhd|
+!i113 0
+R23
+R24
+Abehavior
+R13
+R14
+DEx4 work 6 tb_alu 0 22 ^>^eh=>hK<I`ICR>aJR8R0
+!i122 244
+l51
+L24 158
+VlV`4VU:5Vo2K=2I`e3`2a3
+!s100 n`IJWR[Z@;hOlS5Th[^G93
+R18
+32
+R102
+!i10b 1
+R103
+R104
+R105
+!i113 0
+R23
+R24
+Exorg2
+R34
+R13
+R14
+!i122 241
+R3
+Z106 8/home/tbibus/CprE381/Project1/singlecyclemips/ALU/xorg2.vhd
+Z107 F/home/tbibus/CprE381/Project1/singlecyclemips/ALU/xorg2.vhd
+l0
+R17
+V;hb`C0MKik;h36`3`SzM60
+!s100 [hI[mXFH4_j16U;>U1Lfn2
+R18
+32
+R55
+!i10b 1
+R56
+Z108 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALU/xorg2.vhd|
+Z109 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/xorg2.vhd|
+!i113 0
+R23
+R24
+Adataflow
+R13
+R14
+DEx4 work 5 xorg2 0 22 ;hb`C0MKik;h36`3`SzM60
+!i122 241
+l32
+R39
+VbmLohbkYjJQ`?EHUY>LoL1
+!s100 Z6[FAPS4fBLB`F?OO<AY72
+R18
+32
+R55
+!i10b 1
+R56
+R108
+R109
+!i113 0
+R23
+R24

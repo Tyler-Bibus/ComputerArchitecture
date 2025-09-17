@@ -1,0 +1,424 @@
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+vlib work
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mux_package.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:21 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mux_package.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling package mux_package
+# End time: 11:33:22 on Mar 27,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/addsub.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:26 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/addsub.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity addsub
+# -- Compiling architecture structural of addsub
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/alu.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/alu.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity alu
+# -- Compiling architecture mixed of alu
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/alu_control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/alu_control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity alu_control_unit
+# -- Compiling architecture dataflow of alu_control_unit
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/andg2.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/andg2.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity andg2
+# -- Compiling architecture dataflow of andg2
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/barrel_shifter.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/barrel_shifter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity barrel_shifter
+# -- Compiling architecture structural of barrel_shifter
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/control_unit.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/control_unit.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity control_unit
+# -- Compiling architecture dataflow of control_unit
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/extender.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/extender.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity extender
+# -- Compiling architecture behavior of extender
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/fetch.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/fetch.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity fetch
+# -- Compiling architecture mixed of fetch
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/fulladder.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/fulladder.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity fulladder
+# -- Compiling architecture structural of fulladder
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/invg.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/invg.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity invg
+# -- Compiling architecture dataflow of invg
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mem.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mem.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity mem
+# -- Compiling architecture rtl of mem
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mux2t1_5.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mux2t1_5.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity mux2t1_5
+# -- Compiling architecture structural of mux2t1_5
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mux2t1_N.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mux2t1_N.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity mux2t1_N
+# -- Compiling architecture structural of mux2t1_N
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mux_4.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mux_4.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity mux_4
+# -- Compiling architecture dataflow of mux_4
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mux_8.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mux_8.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity mux_8
+# -- Compiling architecture dataflow of mux_8
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mux_32.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mux_32.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity mux_32
+# -- Compiling architecture dataflow of mux_32
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mux_package.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/mux_package.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling package mux_package
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/oneComp.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/oneComp.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity onecomp
+# -- Compiling architecture structural of onecomp
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/org2.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/org2.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity org2
+# -- Compiling architecture dataflow of org2
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd 
+# -- Loading package STANDARD
+# -- Compiling entity processor
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(17): (vcom-1136) Unknown identifier "std_logic".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(18): (vcom-1136) Unknown identifier "std_logic".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(19): (vcom-1576) Invalid ';' before ')'.
+# ** Note: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(19): VHDL Compiler exiting
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/reg_file.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/reg_file.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity reg_file
+# -- Compiling architecture mixed of reg_file
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/reg_N.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/reg_N.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity reg_N
+# -- Compiling architecture mixed of reg_N
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/rippleadder.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/rippleadder.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity rippleadder
+# -- Compiling architecture structural of rippleadder
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/StructMux2t1.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/StructMux2t1.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity mux2t1
+# -- Compiling architecture structural of mux2t1
+# End time: 11:33:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/xorg2.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:29 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/xorg2.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity xorg2
+# -- Compiling architecture dataflow of xorg2
+# End time: 11:33:29 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:33:39 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd 
+# -- Loading package STANDARD
+# -- Compiling entity processor
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(17): (vcom-1136) Unknown identifier "std_logic".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(18): (vcom-1136) Unknown identifier "std_logic".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(19): (vcom-1576) Invalid ';' before ')'.
+# ** Note: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(19): VHDL Compiler exiting
+# End time: 11:33:39 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:34:13 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity processor
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(25): (vcom-1576) Invalid ';' before ')'.
+# ** Note: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(25): VHDL Compiler exiting
+# End time: 11:34:13 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:34:27 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity processor
+# -- Compiling architecture mixed of processor
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(152): near "signal": (vcom-1576) expecting ';'.
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(208): (vcom-1136) Unknown identifier "internal_PC".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(214): (vcom-1136) Unknown identifier "internal_PC".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(227): (vcom-1136) Unknown identifier "internal_PC".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(226): (vcom-1484) Unknown formal identifier "clk".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(227): (vcom-1484) Unknown formal identifier "addr".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(228): (vcom-1484) Unknown formal identifier "data".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(229): (vcom-1484) Unknown formal identifier "we".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(230): (vcom-1484) Unknown formal identifier "q".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(316): (vcom-1484) Unknown formal identifier "clk".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(317): (vcom-1484) Unknown formal identifier "addr".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(318): (vcom-1484) Unknown formal identifier "data".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(319): (vcom-1484) Unknown formal identifier "we".
+# ** Error: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(320): (vcom-1484) Unknown formal identifier "q".
+# ** Error (suppressible): /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(219): (vcom-1272) Length of formal "i_32_immediate" is 32; length of slice name is 16.
+# ** Error (suppressible): /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(259): (vcom-1272) Length of formal "i_inst" is 6; length of actual is 32.
+# ** Note: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(332): VHDL Compiler exiting
+# End time: 11:34:27 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 16, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:35:09 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity processor
+# -- Compiling architecture mixed of processor
+# ** Error (suppressible): /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(219): (vcom-1272) Length of formal "i_32_immediate" is 32; length of slice name is 16.
+# ** Error (suppressible): /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(259): (vcom-1272) Length of formal "i_inst" is 6; length of actual is 32.
+# ** Note: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(332): VHDL Compiler exiting
+# End time: 11:35:09 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:35:39 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity processor
+# -- Compiling architecture mixed of processor
+# ** Error (suppressible): /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(259): (vcom-1272) Length of formal "i_inst" is 6; length of actual is 32.
+# ** Note: /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd(332): VHDL Compiler exiting
+# End time: 11:35:39 on Mar 27,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:36:16 on Mar 27,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ProcessorIntegration/processor.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity processor
+# -- Compiling architecture mixed of processor
+# End time: 11:36:17 on Mar 27,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

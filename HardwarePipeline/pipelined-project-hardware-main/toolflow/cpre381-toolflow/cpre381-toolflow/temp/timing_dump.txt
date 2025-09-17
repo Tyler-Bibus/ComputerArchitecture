@@ -1,0 +1,560 @@
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 20.1.1 Build 720 11/11/2020 SJ Standard Edition
+    Info: Copyright (C) 2020  Intel Corporation. All rights reserved.
+    Info: Your use of Intel Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Intel Program License 
+    Info: Subscription Agreement, the Intel Quartus Prime License Agreement,
+    Info: the Intel FPGA IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Intel and sold by Intel or its authorized distributors.  Please
+    Info: refer to the applicable agreement for further details, at
+    Info: https://fpgasoftware.intel.com/eula.
+    Info: Processing started: Mon Mar 31 12:51:48 2025
+Info: Command: quartus_sta --sdc=toolflow.sdc toolflow --do_report_timing
+Info: qsta_default_script.tcl version: #1
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 12 of the 12 processors detected
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info (332104): Reading SDC File: 'toolflow.sdc'
+Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow 1200mV 85C Model
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the Timing Analyzer.
+Info (332146): Worst-case setup slack is -20.611
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):   -20.611         -383246.765 iCLK 
+Info (332146): Worst-case hold slack is 0.998
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.998               0.000 iCLK 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 9.739
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.739               0.000 iCLK 
+Info (332115): Report Timing: Found 1 setup paths (1 violated).  Worst case slack is -20.611
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -setup
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is -20.611 (VIOLATED)
+    Info (332115): ===================================================================
+    Info (332115): From Node    : reg_PC:pcReg|dffg:\G_NBit_dff:5:DFFS|s_Q
+    Info (332115): To Node      : reg_file:registerFile|reg_N:\G_32Reg:31:regs|dffg:\G_NBit_dff:2:DFFS|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      3.048      3.048  R        clock network delay
+    Info (332115):      3.280      0.232     uTco  reg_PC:pcReg|dffg:\G_NBit_dff:5:DFFS|s_Q
+    Info (332115):      3.280      0.000 FF  CELL  pcReg|\G_NBit_dff:5:DFFS|s_Q|q
+    Info (332115):      5.660      2.380 FF    IC  IMem|ram~46378|dataa
+    Info (332115):      6.072      0.412 FR  CELL  IMem|ram~46378|combout
+    Info (332115):      6.759      0.687 RR    IC  IMem|ram~46379|datad
+    Info (332115):      6.914      0.155 RR  CELL  IMem|ram~46379|combout
+    Info (332115):      7.115      0.201 RR    IC  IMem|ram~46380|datac
+    Info (332115):      7.402      0.287 RR  CELL  IMem|ram~46380|combout
+    Info (332115):      9.389      1.987 RR    IC  IMem|ram~46383|datad
+    Info (332115):      9.528      0.139 RF  CELL  IMem|ram~46383|combout
+    Info (332115):      9.760      0.232 FF    IC  IMem|ram~46394|datac
+    Info (332115):     10.041      0.281 FF  CELL  IMem|ram~46394|combout
+    Info (332115):     10.309      0.268 FF    IC  IMem|ram~46405|datab
+    Info (332115):     10.732      0.423 FR  CELL  IMem|ram~46405|combout
+    Info (332115):     10.937      0.205 RR    IC  IMem|ram~46406|datad
+    Info (332115):     11.092      0.155 RR  CELL  IMem|ram~46406|combout
+    Info (332115):     12.928      1.836 RR    IC  IMem|ram~46449|datac
+    Info (332115):     13.215      0.287 RR  CELL  IMem|ram~46449|combout
+    Info (332115):     13.419      0.204 RR    IC  IMem|ram~46450|datac
+    Info (332115):     13.704      0.285 RR  CELL  IMem|ram~46450|combout
+    Info (332115):     15.418      1.714 RR    IC  registerFile|Rt_Mux|Mux3~0|datad
+    Info (332115):     15.573      0.155 RR  CELL  registerFile|Rt_Mux|Mux3~0|combout
+    Info (332115):     16.987      1.414 RR    IC  registerFile|Rt_Mux|Mux31~16|dataa
+    Info (332115):     17.387      0.400 RR  CELL  registerFile|Rt_Mux|Mux31~16|combout
+    Info (332115):     18.588      1.201 RR    IC  registerFile|Rt_Mux|Mux31~19|datad
+    Info (332115):     18.727      0.139 RF  CELL  registerFile|Rt_Mux|Mux31~19|combout
+    Info (332115):     18.985      0.258 FF    IC  aluInput2|\G_NBit_MUX:0:MUXI|orOut|o_F~0|datac
+    Info (332115):     19.265      0.280 FF  CELL  aluInput2|\G_NBit_MUX:0:MUXI|orOut|o_F~0|combout
+    Info (332115):     19.547      0.282 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|FirstAdd|carryOut|o_F~0|datac
+    Info (332115):     19.828      0.281 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|FirstAdd|carryOut|o_F~0|combout
+    Info (332115):     20.082      0.254 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:1:RIPADD|carryOut|o_F~0|datac
+    Info (332115):     20.363      0.281 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:1:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     20.611      0.248 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:2:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     20.736      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:2:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     20.989      0.253 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:3:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     21.114      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:3:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     21.369      0.255 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:4:RIPADD|carryOut|o_F~0|datac
+    Info (332115):     21.650      0.281 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:4:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     21.900      0.250 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:5:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     22.025      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:5:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     22.277      0.252 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:6:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     22.402      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:6:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     22.651      0.249 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:7:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     22.776      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:7:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     23.031      0.255 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:8:RIPADD|carryOut|o_F~0|datac
+    Info (332115):     23.312      0.281 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:8:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     23.561      0.249 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:9:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     23.686      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:9:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     23.936      0.250 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:10:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     24.061      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:10:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     24.310      0.249 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:11:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     24.435      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:11:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     24.685      0.250 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:12:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     24.810      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:12:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     25.060      0.250 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:13:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     25.185      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:13:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     26.611      1.426 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:14:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     26.736      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:14:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     26.984      0.248 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:15:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     27.109      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:15:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     27.365      0.256 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:16:RIPADD|carryOut|o_F~0|datac
+    Info (332115):     27.646      0.281 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:16:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     27.895      0.249 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:17:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     28.020      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:17:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     28.270      0.250 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:18:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     28.395      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:18:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     28.645      0.250 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:19:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     28.770      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:19:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     29.018      0.248 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:20:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     29.143      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:20:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     29.397      0.254 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:21:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     29.522      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:21:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     29.765      0.243 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:22:RIPADD|carryOut|o_F~0|datac
+    Info (332115):     30.046      0.281 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:22:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     30.296      0.250 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:23:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     30.421      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:23:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     30.671      0.250 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:24:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     30.796      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:24:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     31.045      0.249 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:25:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     31.170      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:25:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     31.420      0.250 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:26:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     31.545      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:26:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     31.802      0.257 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:27:RIPADD|carryOut|o_F~0|datac
+    Info (332115):     32.083      0.281 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:27:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     32.340      0.257 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:28:RIPADD|carryOut|o_F~0|datac
+    Info (332115):     32.621      0.281 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:28:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     34.048      1.427 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:29:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     34.173      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:29:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     34.413      0.240 FF    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:30:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     34.538      0.125 FF  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:30:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     34.801      0.263 FF    IC  aluUnit|G_MUX|Mux31~6|datad
+    Info (332115):     34.951      0.150 FR  CELL  aluUnit|G_MUX|Mux31~6|combout
+    Info (332115):     35.164      0.213 RR    IC  aluUnit|G_MUX|Mux31~12|datad
+    Info (332115):     35.319      0.155 RR  CELL  aluUnit|G_MUX|Mux31~12|combout
+    Info (332115):     36.790      1.471 RR    IC  finalMuxWriteBack|\G_NBit_MUX:6:MUXI|orOut|o_F~8|datac
+    Info (332115):     37.060      0.270 RF  CELL  finalMuxWriteBack|\G_NBit_MUX:6:MUXI|orOut|o_F~8|combout
+    Info (332115):     38.118      1.058 FF    IC  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~2|dataa
+    Info (332115):     38.509      0.391 FR  CELL  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~2|combout
+    Info (332115):     38.712      0.203 RR    IC  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~3|datad
+    Info (332115):     38.867      0.155 RR  CELL  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~3|combout
+    Info (332115):     43.626      4.759 RR    IC  registerFile|\G_32Reg:31:regs|\G_NBit_dff:2:DFFS|s_Q~feeder|datac
+    Info (332115):     43.913      0.287 RR  CELL  registerFile|\G_32Reg:31:regs|\G_NBit_dff:2:DFFS|s_Q~feeder|combout
+    Info (332115):     43.913      0.000 RR    IC  registerFile|\G_32Reg:31:regs|\G_NBit_dff:2:DFFS|s_Q|d
+    Info (332115):     44.000      0.087 RR  CELL  reg_file:registerFile|reg_N:\G_32Reg:31:regs|dffg:\G_NBit_dff:2:DFFS|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     23.383      3.383  R        clock network delay
+    Info (332115):     23.391      0.008           clock pessimism removed
+    Info (332115):     23.371     -0.020           clock uncertainty
+    Info (332115):     23.389      0.018     uTsu  reg_file:registerFile|reg_N:\G_32Reg:31:regs|dffg:\G_NBit_dff:2:DFFS|s_Q
+    Info (332115): Data Arrival Time  :    44.000
+    Info (332115): Data Required Time :    23.389
+    Info (332115): Slack              :   -20.611 (VIOLATED)
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.998
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -hold
+    Info (332115): -stdout
+Info (332115): Path #1: Hold slack is 0.998 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : reg_PC:pcReg|dffg:\G_NBit_dff:15:DFFS|s_Q
+    Info (332115): To Node      : reg_PC:pcReg|dffg:\G_NBit_dff:15:DFFS|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      3.416      3.416  R        clock network delay
+    Info (332115):      3.648      0.232     uTco  reg_PC:pcReg|dffg:\G_NBit_dff:15:DFFS|s_Q
+    Info (332115):      3.648      0.000 RR  CELL  pcReg|\G_NBit_dff:15:DFFS|s_Q|q
+    Info (332115):      3.929      0.281 RR    IC  fetchUnit|finalMux|MX_Out[15]~96|datad
+    Info (332115):      4.078      0.149 RR  CELL  fetchUnit|finalMux|MX_Out[15]~96|combout
+    Info (332115):      4.304      0.226 RR    IC  fetchUnit|finalMux|MX_Out[15]~77|dataa
+    Info (332115):      4.630      0.326 RR  CELL  fetchUnit|finalMux|MX_Out[15]~77|combout
+    Info (332115):      4.630      0.000 RR    IC  pcReg|\G_NBit_dff:15:DFFS|s_Q|d
+    Info (332115):      4.699      0.069 RR  CELL  reg_PC:pcReg|dffg:\G_NBit_dff:15:DFFS|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      3.547      3.547  R        clock network delay
+    Info (332115):      3.515     -0.032           clock pessimism removed
+    Info (332115):      3.515      0.000           clock uncertainty
+    Info (332115):      3.701      0.186      uTh  reg_PC:pcReg|dffg:\G_NBit_dff:15:DFFS|s_Q
+    Info (332115): Data Arrival Time  :     4.699
+    Info (332115): Data Required Time :     3.701
+    Info (332115): Slack              :     0.998 
+    Info (332115): ===================================================================
+Info: Analyzing Slow 1200mV 0C Model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the Timing Analyzer.
+Info (332146): Worst-case setup slack is -17.549
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):   -17.549         -298150.352 iCLK 
+Info (332146): Worst-case hold slack is 0.909
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.909               0.000 iCLK 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 9.766
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.766               0.000 iCLK 
+Info (332115): Report Timing: Found 1 setup paths (1 violated).  Worst case slack is -17.549
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -setup
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is -17.549 (VIOLATED)
+    Info (332115): ===================================================================
+    Info (332115): From Node    : reg_PC:pcReg|dffg:\G_NBit_dff:5:DFFS|s_Q
+    Info (332115): To Node      : reg_file:registerFile|reg_N:\G_32Reg:31:regs|dffg:\G_NBit_dff:2:DFFS|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      2.761      2.761  R        clock network delay
+    Info (332115):      2.974      0.213     uTco  reg_PC:pcReg|dffg:\G_NBit_dff:5:DFFS|s_Q
+    Info (332115):      2.974      0.000 FF  CELL  pcReg|\G_NBit_dff:5:DFFS|s_Q|q
+    Info (332115):      5.114      2.140 FF    IC  IMem|ram~46378|dataa
+    Info (332115):      5.483      0.369 FR  CELL  IMem|ram~46378|combout
+    Info (332115):      6.130      0.647 RR    IC  IMem|ram~46379|datad
+    Info (332115):      6.274      0.144 RR  CELL  IMem|ram~46379|combout
+    Info (332115):      6.458      0.184 RR    IC  IMem|ram~46380|datac
+    Info (332115):      6.723      0.265 RR  CELL  IMem|ram~46380|combout
+    Info (332115):      8.591      1.868 RR    IC  IMem|ram~46383|datad
+    Info (332115):      8.716      0.125 RF  CELL  IMem|ram~46383|combout
+    Info (332115):      8.928      0.212 FF    IC  IMem|ram~46394|datac
+    Info (332115):      9.180      0.252 FF  CELL  IMem|ram~46394|combout
+    Info (332115):      9.423      0.243 FF    IC  IMem|ram~46405|datab
+    Info (332115):      9.800      0.377 FR  CELL  IMem|ram~46405|combout
+    Info (332115):      9.989      0.189 RR    IC  IMem|ram~46406|datad
+    Info (332115):     10.133      0.144 RR  CELL  IMem|ram~46406|combout
+    Info (332115):     11.869      1.736 RR    IC  IMem|ram~46449|datac
+    Info (332115):     12.134      0.265 RR  CELL  IMem|ram~46449|combout
+    Info (332115):     12.321      0.187 RR    IC  IMem|ram~46450|datac
+    Info (332115):     12.584      0.263 RR  CELL  IMem|ram~46450|combout
+    Info (332115):     14.179      1.595 RR    IC  registerFile|Rt_Mux|Mux3~0|datad
+    Info (332115):     14.323      0.144 RR  CELL  registerFile|Rt_Mux|Mux3~0|combout
+    Info (332115):     15.664      1.341 RR    IC  registerFile|Rt_Mux|Mux31~16|dataa
+    Info (332115):     16.031      0.367 RR  CELL  registerFile|Rt_Mux|Mux31~16|combout
+    Info (332115):     17.178      1.147 RR    IC  registerFile|Rt_Mux|Mux31~19|datad
+    Info (332115):     17.322      0.144 RR  CELL  registerFile|Rt_Mux|Mux31~19|combout
+    Info (332115):     17.530      0.208 RR    IC  aluInput2|\G_NBit_MUX:0:MUXI|orOut|o_F~0|datac
+    Info (332115):     17.795      0.265 RR  CELL  aluInput2|\G_NBit_MUX:0:MUXI|orOut|o_F~0|combout
+    Info (332115):     18.023      0.228 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|FirstAdd|carryOut|o_F~0|datac
+    Info (332115):     18.286      0.263 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|FirstAdd|carryOut|o_F~0|combout
+    Info (332115):     18.491      0.205 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:1:RIPADD|carryOut|o_F~0|datac
+    Info (332115):     18.756      0.265 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:1:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     18.964      0.208 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:2:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     19.108      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:2:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     19.320      0.212 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:3:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     19.464      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:3:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     19.670      0.206 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:4:RIPADD|carryOut|o_F~0|datac
+    Info (332115):     19.935      0.265 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:4:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     20.145      0.210 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:5:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     20.289      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:5:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     20.500      0.211 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:6:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     20.644      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:6:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     20.852      0.208 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:7:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     20.996      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:7:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     21.202      0.206 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:8:RIPADD|carryOut|o_F~0|datac
+    Info (332115):     21.467      0.265 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:8:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     21.676      0.209 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:9:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     21.820      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:9:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     22.029      0.209 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:10:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     22.173      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:10:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     22.382      0.209 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:11:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     22.526      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:11:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     22.736      0.210 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:12:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     22.880      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:12:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     23.089      0.209 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:13:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     23.233      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:13:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     24.539      1.306 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:14:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     24.683      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:14:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     24.891      0.208 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:15:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     25.035      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:15:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     25.242      0.207 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:16:RIPADD|carryOut|o_F~0|datac
+    Info (332115):     25.507      0.265 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:16:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     25.716      0.209 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:17:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     25.860      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:17:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     26.070      0.210 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:18:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     26.214      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:18:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     26.424      0.210 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:19:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     26.568      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:19:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     26.776      0.208 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:20:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     26.920      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:20:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     27.132      0.212 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:21:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     27.276      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:21:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     27.466      0.190 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:22:RIPADD|carryOut|o_F~0|datac
+    Info (332115):     27.731      0.265 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:22:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     27.941      0.210 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:23:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     28.085      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:23:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     28.295      0.210 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:24:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     28.439      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:24:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     28.648      0.209 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:25:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     28.792      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:25:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     29.002      0.210 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:26:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     29.146      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:26:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     29.353      0.207 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:27:RIPADD|carryOut|o_F~0|datac
+    Info (332115):     29.618      0.265 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:27:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     29.825      0.207 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:28:RIPADD|carryOut|o_F~0|datac
+    Info (332115):     30.090      0.265 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:28:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     31.384      1.294 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:29:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     31.528      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:29:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     31.724      0.196 RR    IC  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:30:RIPADD|carryOut|o_F~0|datad
+    Info (332115):     31.868      0.144 RR  CELL  aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:30:RIPADD|carryOut|o_F~0|combout
+    Info (332115):     32.085      0.217 RR    IC  aluUnit|G_MUX|Mux31~6|datad
+    Info (332115):     32.229      0.144 RR  CELL  aluUnit|G_MUX|Mux31~6|combout
+    Info (332115):     32.425      0.196 RR    IC  aluUnit|G_MUX|Mux31~12|datad
+    Info (332115):     32.569      0.144 RR  CELL  aluUnit|G_MUX|Mux31~12|combout
+    Info (332115):     33.953      1.384 RR    IC  finalMuxWriteBack|\G_NBit_MUX:6:MUXI|orOut|o_F~8|datac
+    Info (332115):     34.198      0.245 RF  CELL  finalMuxWriteBack|\G_NBit_MUX:6:MUXI|orOut|o_F~8|combout
+    Info (332115):     35.143      0.945 FF    IC  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~2|dataa
+    Info (332115):     35.492      0.349 FR  CELL  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~2|combout
+    Info (332115):     35.679      0.187 RR    IC  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~3|datad
+    Info (332115):     35.823      0.144 RR  CELL  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~3|combout
+    Info (332115):     40.284      4.461 RR    IC  registerFile|\G_32Reg:31:regs|\G_NBit_dff:2:DFFS|s_Q~feeder|datac
+    Info (332115):     40.549      0.265 RR  CELL  registerFile|\G_32Reg:31:regs|\G_NBit_dff:2:DFFS|s_Q~feeder|combout
+    Info (332115):     40.549      0.000 RR    IC  registerFile|\G_32Reg:31:regs|\G_NBit_dff:2:DFFS|s_Q|d
+    Info (332115):     40.629      0.080 RR  CELL  reg_file:registerFile|reg_N:\G_32Reg:31:regs|dffg:\G_NBit_dff:2:DFFS|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     23.074      3.074  R        clock network delay
+    Info (332115):     23.081      0.007           clock pessimism removed
+    Info (332115):     23.061     -0.020           clock uncertainty
+    Info (332115):     23.080      0.019     uTsu  reg_file:registerFile|reg_N:\G_32Reg:31:regs|dffg:\G_NBit_dff:2:DFFS|s_Q
+    Info (332115): Data Arrival Time  :    40.629
+    Info (332115): Data Required Time :    23.080
+    Info (332115): Slack              :   -17.549 (VIOLATED)
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.909
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -hold
+    Info (332115): -stdout
+Info (332115): Path #1: Hold slack is 0.909 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : reg_PC:pcReg|dffg:\G_NBit_dff:15:DFFS|s_Q
+    Info (332115): To Node      : reg_PC:pcReg|dffg:\G_NBit_dff:15:DFFS|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      3.111      3.111  R        clock network delay
+    Info (332115):      3.324      0.213     uTco  reg_PC:pcReg|dffg:\G_NBit_dff:15:DFFS|s_Q
+    Info (332115):      3.324      0.000 RR  CELL  pcReg|\G_NBit_dff:15:DFFS|s_Q|q
+    Info (332115):      3.581      0.257 RR    IC  fetchUnit|finalMux|MX_Out[15]~96|datad
+    Info (332115):      3.701      0.120 RF  CELL  fetchUnit|finalMux|MX_Out[15]~96|combout
+    Info (332115):      3.941      0.240 FF    IC  fetchUnit|finalMux|MX_Out[15]~77|dataa
+    Info (332115):      4.216      0.275 FF  CELL  fetchUnit|finalMux|MX_Out[15]~77|combout
+    Info (332115):      4.216      0.000 FF    IC  pcReg|\G_NBit_dff:15:DFFS|s_Q|d
+    Info (332115):      4.281      0.065 FF  CELL  reg_PC:pcReg|dffg:\G_NBit_dff:15:DFFS|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      3.229      3.229  R        clock network delay
+    Info (332115):      3.201     -0.028           clock pessimism removed
+    Info (332115):      3.201      0.000           clock uncertainty
+    Info (332115):      3.372      0.171      uTh  reg_PC:pcReg|dffg:\G_NBit_dff:15:DFFS|s_Q
+    Info (332115): Data Arrival Time  :     4.281
+    Info (332115): Data Required Time :     3.372
+    Info (332115): Slack              :     0.909 
+    Info (332115): ===================================================================
+Info: Analyzing Fast 1200mV 0C Model
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the Timing Analyzer.
+Info (332146): Worst-case setup slack is -0.819
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    -0.819              -1.625 iCLK 
+Info (332146): Worst-case hold slack is 0.451
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.451               0.000 iCLK 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 9.405
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.405               0.000 iCLK 
+Info (332115): Report Timing: Found 1 setup paths (1 violated).  Worst case slack is -0.819
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -setup
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is -0.819 (VIOLATED)
+    Info (332115): ===================================================================
+    Info (332115): From Node    : reg_PC:pcReg|dffg:\G_NBit_dff:6:DFFS|s_Q
+    Info (332115): To Node      : reg_file:registerFile|reg_N:\G_32Reg:31:regs|dffg:\G_NBit_dff:2:DFFS|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      1.641      1.641  R        clock network delay
+    Info (332115):      1.746      0.105     uTco  reg_PC:pcReg|dffg:\G_NBit_dff:6:DFFS|s_Q
+    Info (332115):      1.746      0.000 FF  CELL  pcReg|\G_NBit_dff:6:DFFS|s_Q|q
+    Info (332115):      3.104      1.358 FF    IC  IMem|ram~33120|datab
+    Info (332115):      3.311      0.207 FF  CELL  IMem|ram~33120|combout
+    Info (332115):      3.418      0.107 FF    IC  IMem|ram~33121|datad
+    Info (332115):      3.481      0.063 FF  CELL  IMem|ram~33121|combout
+    Info (332115):      4.336      0.855 FF    IC  IMem|ram~33124|datac
+    Info (332115):      4.469      0.133 FF  CELL  IMem|ram~33124|combout
+    Info (332115):      4.576      0.107 FF    IC  IMem|ram~33127|datad
+    Info (332115):      4.639      0.063 FF  CELL  IMem|ram~33127|combout
+    Info (332115):      5.481      0.842 FF    IC  IMem|ram~33138|datad
+    Info (332115):      5.544      0.063 FF  CELL  IMem|ram~33138|combout
+    Info (332115):      5.652      0.108 FF    IC  IMem|ram~33149|datad
+    Info (332115):      5.715      0.063 FF  CELL  IMem|ram~33149|combout
+    Info (332115):      6.103      0.388 FF    IC  IMem|ram~33150|datac
+    Info (332115):      6.236      0.133 FF  CELL  IMem|ram~33150|combout
+    Info (332115):      7.306      1.070 FF    IC  IMem|ram~33321|datac
+    Info (332115):      7.439      0.133 FF  CELL  IMem|ram~33321|combout
+    Info (332115):      7.548      0.109 FF    IC  IMem|ram~33492|datad
+    Info (332115):      7.620      0.072 FR  CELL  IMem|ram~33492|combout
+    Info (332115):      8.016      0.396 RR    IC  aluControl|o_Sel~9|datac
+    Info (332115):      8.141      0.125 RF  CELL  aluControl|o_Sel~9|combout
+    Info (332115):      8.541      0.400 FF    IC  aluControl|o_Sel~26|datad
+    Info (332115):      8.604      0.063 FF  CELL  aluControl|o_Sel~26|combout
+    Info (332115):      8.735      0.131 FF    IC  aluControl|o_Sel~10|datab
+    Info (332115):      8.942      0.207 FF  CELL  aluControl|o_Sel~10|combout
+    Info (332115):      9.098      0.156 FF    IC  aluControl|o_Sel[1]~11|dataa
+    Info (332115):      9.268      0.170 FR  CELL  aluControl|o_Sel[1]~11|combout
+    Info (332115):      9.380      0.112 RR    IC  aluControl|o_Sel[3]~25|datad
+    Info (332115):      9.446      0.066 RF  CELL  aluControl|o_Sel[3]~25|combout
+    Info (332115):     10.294      0.848 FF    IC  aluUnit|G_MUX_4|Mux31~0|datab
+    Info (332115):     10.470      0.176 FF  CELL  aluUnit|G_MUX_4|Mux31~0|combout
+    Info (332115):     11.394      0.924 FF    IC  aluUnit|G_MUX_4|Mux28~105|datac
+    Info (332115):     11.527      0.133 FF  CELL  aluUnit|G_MUX_4|Mux28~105|combout
+    Info (332115):     11.637      0.110 FF    IC  aluUnit|G_MUX_4|Mux28~107|datac
+    Info (332115):     11.770      0.133 FF  CELL  aluUnit|G_MUX_4|Mux28~107|combout
+    Info (332115):     12.170      0.400 FF    IC  aluUnit|G_MUX_4|Mux28~139|datac
+    Info (332115):     12.303      0.133 FF  CELL  aluUnit|G_MUX_4|Mux28~139|combout
+    Info (332115):     12.425      0.122 FF    IC  aluUnit|G_MUX|Mux24~2|datad
+    Info (332115):     12.488      0.063 FF  CELL  aluUnit|G_MUX|Mux24~2|combout
+    Info (332115):     12.599      0.111 FF    IC  aluUnit|G_MUX|Mux24~3|datad
+    Info (332115):     12.662      0.063 FF  CELL  aluUnit|G_MUX|Mux24~3|combout
+    Info (332115):     12.770      0.108 FF    IC  aluUnit|G_MUX|Mux24~4|datad
+    Info (332115):     12.833      0.063 FF  CELL  aluUnit|G_MUX|Mux24~4|combout
+    Info (332115):     12.940      0.107 FF    IC  aluUnit|G_MUX|Mux24~5|datad
+    Info (332115):     13.003      0.063 FF  CELL  aluUnit|G_MUX|Mux24~5|combout
+    Info (332115):     13.110      0.107 FF    IC  aluUnit|G_MUX|Mux24~6|datad
+    Info (332115):     13.173      0.063 FF  CELL  aluUnit|G_MUX|Mux24~6|combout
+    Info (332115):     13.280      0.107 FF    IC  aluUnit|G_MUX|Mux24~7|datad
+    Info (332115):     13.343      0.063 FF  CELL  aluUnit|G_MUX|Mux24~7|combout
+    Info (332115):     14.831      1.488 FF    IC  DMem|ram~49592|datab
+    Info (332115):     15.038      0.207 FF  CELL  DMem|ram~49592|combout
+    Info (332115):     15.169      0.131 FF    IC  DMem|ram~49593|datab
+    Info (332115):     15.376      0.207 FF  CELL  DMem|ram~49593|combout
+    Info (332115):     15.928      0.552 FF    IC  DMem|ram~49601|dataa
+    Info (332115):     16.132      0.204 FF  CELL  DMem|ram~49601|combout
+    Info (332115):     17.330      1.198 FF    IC  DMem|ram~49602|datad
+    Info (332115):     17.393      0.063 FF  CELL  DMem|ram~49602|combout
+    Info (332115):     17.504      0.111 FF    IC  DMem|ram~49645|datac
+    Info (332115):     17.637      0.133 FF  CELL  DMem|ram~49645|combout
+    Info (332115):     17.745      0.108 FF    IC  DMem|ram~49688|datad
+    Info (332115):     17.808      0.063 FF  CELL  DMem|ram~49688|combout
+    Info (332115):     18.597      0.789 FF    IC  DMem|ram~49689|datac
+    Info (332115):     18.730      0.133 FF  CELL  DMem|ram~49689|combout
+    Info (332115):     18.836      0.106 FF    IC  DMem|ram~49860|datad
+    Info (332115):     18.899      0.063 FF  CELL  DMem|ram~49860|combout
+    Info (332115):     19.011      0.112 FF    IC  halfMux|MX_Out[10]~19|datad
+    Info (332115):     19.074      0.063 FF  CELL  halfMux|MX_Out[10]~19|combout
+    Info (332115):     19.191      0.117 FF    IC  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~0|datad
+    Info (332115):     19.254      0.063 FF  CELL  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~0|combout
+    Info (332115):     19.362      0.108 FF    IC  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~1|datad
+    Info (332115):     19.425      0.063 FF  CELL  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~1|combout
+    Info (332115):     19.536      0.111 FF    IC  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~2|datac
+    Info (332115):     19.669      0.133 FF  CELL  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~2|combout
+    Info (332115):     19.776      0.107 FF    IC  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~3|datad
+    Info (332115):     19.839      0.063 FF  CELL  finalMuxWriteBack|\G_NBit_MUX:2:MUXI|orOut|o_F~3|combout
+    Info (332115):     22.418      2.579 FF    IC  registerFile|\G_32Reg:31:regs|\G_NBit_dff:2:DFFS|s_Q~feeder|datac
+    Info (332115):     22.551      0.133 FF  CELL  registerFile|\G_32Reg:31:regs|\G_NBit_dff:2:DFFS|s_Q~feeder|combout
+    Info (332115):     22.551      0.000 FF    IC  registerFile|\G_32Reg:31:regs|\G_NBit_dff:2:DFFS|s_Q|d
+    Info (332115):     22.601      0.050 FF  CELL  reg_file:registerFile|reg_N:\G_32Reg:31:regs|dffg:\G_NBit_dff:2:DFFS|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     21.790      1.790  R        clock network delay
+    Info (332115):     21.795      0.005           clock pessimism removed
+    Info (332115):     21.775     -0.020           clock uncertainty
+    Info (332115):     21.782      0.007     uTsu  reg_file:registerFile|reg_N:\G_32Reg:31:regs|dffg:\G_NBit_dff:2:DFFS|s_Q
+    Info (332115): Data Arrival Time  :    22.601
+    Info (332115): Data Required Time :    21.782
+    Info (332115): Slack              :    -0.819 (VIOLATED)
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.451
+    Info (332115): -to_clock [get_clocks {iCLK}]
+    Info (332115): -hold
+    Info (332115): -stdout
+Info (332115): Path #1: Hold slack is 0.451 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : reg_PC:pcReg|dffg:\G_NBit_dff:15:DFFS|s_Q
+    Info (332115): To Node      : reg_PC:pcReg|dffg:\G_NBit_dff:15:DFFS|s_Q
+    Info (332115): Launch Clock : iCLK
+    Info (332115): Latch Clock  : iCLK
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      1.798      1.798  R        clock network delay
+    Info (332115):      1.903      0.105     uTco  reg_PC:pcReg|dffg:\G_NBit_dff:15:DFFS|s_Q
+    Info (332115):      1.903      0.000 RR  CELL  pcReg|\G_NBit_dff:15:DFFS|s_Q|q
+    Info (332115):      2.036      0.133 RR    IC  fetchUnit|finalMux|MX_Out[15]~96|datad
+    Info (332115):      2.101      0.065 RR  CELL  fetchUnit|finalMux|MX_Out[15]~96|combout
+    Info (332115):      2.200      0.099 RR    IC  fetchUnit|finalMux|MX_Out[15]~77|dataa
+    Info (332115):      2.353      0.153 RR  CELL  fetchUnit|finalMux|MX_Out[15]~77|combout
+    Info (332115):      2.353      0.000 RR    IC  pcReg|\G_NBit_dff:15:DFFS|s_Q|d
+    Info (332115):      2.384      0.031 RR  CELL  reg_PC:pcReg|dffg:\G_NBit_dff:15:DFFS|s_Q
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      1.869      1.869  R        clock network delay
+    Info (332115):      1.849     -0.020           clock pessimism removed
+    Info (332115):      1.849      0.000           clock uncertainty
+    Info (332115):      1.933      0.084      uTh  reg_PC:pcReg|dffg:\G_NBit_dff:15:DFFS|s_Q
+    Info (332115): Data Arrival Time  :     2.384
+    Info (332115): Data Required Time :     1.933
+    Info (332115): Slack              :     0.451 
+    Info (332115): ===================================================================
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus Prime Timing Analyzer was successful. 0 errors, 4 warnings
+    Info: Peak virtual memory: 2899 megabytes
+    Info: Processing ended: Mon Mar 31 12:52:42 2025
+    Info: Elapsed time: 00:00:54
+    Info: Total CPU time (on all processors): 00:01:09

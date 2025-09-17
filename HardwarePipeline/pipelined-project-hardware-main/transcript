@@ -1,0 +1,407 @@
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+cd /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 18:37:48 on Apr 07,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity ID_EX
+# -- Compiling architecture mixed of ID_EX
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(91): Signal [mode IN port] "i_RegDst" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(91): Signal [mode OUT port] "o_RegDst" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(95): Signal [mode IN port] "i_Branch" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(95): Signal [mode OUT port] "o_Branch" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(99): Signal [mode IN port] "i_MemRead" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(99): Signal [mode OUT port] "o_MemRead" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(103): Signal [mode IN port] "i_MemWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(103): Signal [mode OUT port] "o_MemWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): Signal [mode IN port] "i_ALUSrc" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): Signal [mode OUT port] "o_ALUSrc" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(111): Signal [mode IN port] "i_RegWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(111): Signal [mode OUT port] "o_RegWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(115): Signal [mode IN port] "i_Jump" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(115): Signal [mode OUT port] "o_Jump" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): Signal [mode IN port] "i_BranchNE" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): Signal [mode OUT port] "o_BranchNE" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(123): Signal [mode IN port] "i_jal_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(123): Signal [mode OUT port] "o_jal_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(127): Signal [mode IN port] "i_jr_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(127): Signal [mode OUT port] "o_jr_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): Signal [mode IN port] "i_LdExtend" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): Signal [mode OUT port] "o_LdExtend" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(135): Signal [mode IN port] "i_Halt" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(135): Signal [mode OUT port] "o_Halt" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(139): Signal [mode IN port] "i_MemtoReg" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(139): Signal [mode OUT port] "o_MemtoReg" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Note: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(162): VHDL Compiler exiting
+# End time: 18:37:48 on Apr 07,2025, Elapsed time: 0:00:00
+# Errors: 26, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 18:40:00 on Apr 07,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity ID_EX
+# -- Compiling architecture mixed of ID_EX
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(91): Signal [mode IN port] "i_RegDst" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(91): Signal [mode OUT port] "o_RegDst" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(95): Signal [mode IN port] "i_Branch" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(95): Signal [mode OUT port] "o_Branch" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(99): Signal [mode IN port] "i_MemRead" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(99): Signal [mode OUT port] "o_MemRead" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(103): Signal [mode IN port] "i_MemWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(103): Signal [mode OUT port] "o_MemWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): Signal [mode IN port] "i_ALUSrc" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): Signal [mode OUT port] "o_ALUSrc" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(111): Signal [mode IN port] "i_RegWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(111): Signal [mode OUT port] "o_RegWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(115): Signal [mode IN port] "i_Jump" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(115): Signal [mode OUT port] "o_Jump" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): Signal [mode IN port] "i_BranchNE" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): Signal [mode OUT port] "o_BranchNE" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(123): Signal [mode IN port] "i_jal_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(123): Signal [mode OUT port] "o_jal_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(127): Signal [mode IN port] "i_jr_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(127): Signal [mode OUT port] "o_jr_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): Signal [mode IN port] "i_LdExtend" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): Signal [mode OUT port] "o_LdExtend" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(135): Signal [mode IN port] "i_Halt" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(135): Signal [mode OUT port] "o_Halt" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(139): Signal [mode IN port] "i_MemtoReg" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(139): Signal [mode OUT port] "o_MemtoReg" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Note: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(162): VHDL Compiler exiting
+# End time: 18:40:00 on Apr 07,2025, Elapsed time: 0:00:00
+# Errors: 26, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 18:40:01 on Apr 07,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity ID_EX
+# -- Compiling architecture mixed of ID_EX
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(91): Signal [mode IN port] "i_RegDst" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(91): Signal [mode OUT port] "o_RegDst" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(95): Signal [mode IN port] "i_Branch" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(95): Signal [mode OUT port] "o_Branch" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(99): Signal [mode IN port] "i_MemRead" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(99): Signal [mode OUT port] "o_MemRead" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(103): Signal [mode IN port] "i_MemWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(103): Signal [mode OUT port] "o_MemWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): Signal [mode IN port] "i_ALUSrc" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): Signal [mode OUT port] "o_ALUSrc" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(111): Signal [mode IN port] "i_RegWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(111): Signal [mode OUT port] "o_RegWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(115): Signal [mode IN port] "i_Jump" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(115): Signal [mode OUT port] "o_Jump" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): Signal [mode IN port] "i_BranchNE" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): Signal [mode OUT port] "o_BranchNE" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(123): Signal [mode IN port] "i_jal_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(123): Signal [mode OUT port] "o_jal_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(127): Signal [mode IN port] "i_jr_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(127): Signal [mode OUT port] "o_jr_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): Signal [mode IN port] "i_LdExtend" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): Signal [mode OUT port] "o_LdExtend" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(135): Signal [mode IN port] "i_Halt" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(135): Signal [mode OUT port] "o_Halt" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(139): Signal [mode IN port] "i_MemtoReg" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(139): Signal [mode OUT port] "o_MemtoReg" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Note: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(162): VHDL Compiler exiting
+# End time: 18:40:01 on Apr 07,2025, Elapsed time: 0:00:00
+# Errors: 26, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 18:40:02 on Apr 07,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity ID_EX
+# -- Compiling architecture mixed of ID_EX
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(91): Signal [mode IN port] "i_RegDst" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(91): Signal [mode OUT port] "o_RegDst" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(95): Signal [mode IN port] "i_Branch" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(95): Signal [mode OUT port] "o_Branch" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(99): Signal [mode IN port] "i_MemRead" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(99): Signal [mode OUT port] "o_MemRead" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(103): Signal [mode IN port] "i_MemWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(103): Signal [mode OUT port] "o_MemWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): Signal [mode IN port] "i_ALUSrc" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): Signal [mode OUT port] "o_ALUSrc" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(111): Signal [mode IN port] "i_RegWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(111): Signal [mode OUT port] "o_RegWrite" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(115): Signal [mode IN port] "i_Jump" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(115): Signal [mode OUT port] "o_Jump" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): Signal [mode IN port] "i_BranchNE" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): Signal [mode OUT port] "o_BranchNE" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(123): Signal [mode IN port] "i_jal_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(123): Signal [mode OUT port] "o_jal_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(127): Signal [mode IN port] "i_jr_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(127): Signal [mode OUT port] "o_jr_ctl" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): Signal [mode IN port] "i_LdExtend" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): Signal [mode OUT port] "o_LdExtend" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(135): Signal [mode IN port] "i_Halt" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(135): Signal [mode OUT port] "o_Halt" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(139): Signal [mode IN port] "i_MemtoReg" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(139): Signal [mode OUT port] "o_MemtoReg" is type ieee.std_logic_1164.STD_LOGIC; expecting type ieee.std_logic_1164.STD_LOGIC_VECTOR.
+# ** Note: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(162): VHDL Compiler exiting
+# End time: 18:40:02 on Apr 07,2025, Elapsed time: 0:00:00
+# Errors: 26, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 18:41:06 on Apr 07,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity ID_EX
+# -- Compiling architecture mixed of ID_EX
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(98): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(101): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(104): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(110): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(113): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(116): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(122): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(125): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(128): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(134): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(98): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(101): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(104): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(110): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(113): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(116): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(122): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(125): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(128): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(134): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Note: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(157): VHDL Compiler exiting
+# End time: 18:41:06 on Apr 07,2025, Elapsed time: 0:00:00
+# Errors: 26, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 18:41:07 on Apr 07,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity ID_EX
+# -- Compiling architecture mixed of ID_EX
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(98): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(101): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(104): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(110): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(113): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(116): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(122): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(125): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(128): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(134): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(98): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(101): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(104): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(110): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(113): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(116): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(122): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(125): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(128): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(134): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Note: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(157): VHDL Compiler exiting
+# End time: 18:41:07 on Apr 07,2025, Elapsed time: 0:00:00
+# Errors: 26, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 18:41:07 on Apr 07,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity ID_EX
+# -- Compiling architecture mixed of ID_EX
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(98): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(101): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(104): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(110): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(113): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(116): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(122): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(125): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(128): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(134): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(98): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(101): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(104): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(110): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(113): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(116): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(122): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(125): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(128): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(134): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Note: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(157): VHDL Compiler exiting
+# End time: 18:41:07 on Apr 07,2025, Elapsed time: 0:00:00
+# Errors: 26, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 18:41:08 on Apr 07,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity ID_EX
+# -- Compiling architecture mixed of ID_EX
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(98): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(101): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(104): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(110): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(113): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(116): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(122): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(125): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(128): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(134): (vcom-1484) Unknown formal identifier "i_WEn".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(98): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(101): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(104): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(107): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(110): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(113): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(116): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(119): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(122): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(125): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(128): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(131): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(134): (vcom-1035) Formal port "i_WE" has OPEN or no actual associated with it.
+# ** Note: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd(157): VHDL Compiler exiting
+# End time: 18:41:08 on Apr 07,2025, Elapsed time: 0:00:00
+# Errors: 26, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 18:42:53 on Apr 07,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity ID_EX
+# -- Compiling architecture mixed of ID_EX
+# End time: 18:42:53 on Apr 07,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 18:47:56 on Apr 07,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity ID_EX
+# -- Compiling architecture mixed of ID_EX
+# End time: 18:47:56 on Apr 07,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 19:00:37 on Apr 07,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity EX_MEM
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd(34): (vcom-1294) Declaration with designator "i_ALUSrc" already exists in this region.
+# ** =====> Prior declaration of "i_ALUSrc" is at /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd(24).
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd(56): (vcom-1294) Declaration with designator "o_ALUSrc" already exists in this region.
+# ** =====> Prior declaration of "o_ALUSrc" is at /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd(46).
+# ** Note: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd(65): VHDL Compiler exiting
+# End time: 19:00:38 on Apr 07,2025, Elapsed time: 0:00:01
+# Errors: 2, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 19:04:29 on Apr 07,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity EX_MEM
+# -- Compiling architecture mixed of EX_MEM
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd(131): (vcom-1484) Unknown formal identifier "i_WE".
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd(131): (vcom-1035) Formal port "i_WEn" has OPEN or no actual associated with it.
+# ** Note: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd(141): VHDL Compiler exiting
+# End time: 19:04:29 on Apr 07,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 19:05:08 on Apr 07,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity EX_MEM
+# -- Compiling architecture mixed of EX_MEM
+# End time: 19:05:08 on Apr 07,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

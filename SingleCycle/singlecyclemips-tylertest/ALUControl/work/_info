@@ -1,0 +1,136 @@
+m255
+K4
+z2
+Z0 !s12c _opt1
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+Z2 !s12c _opt
+R1
+R0
+R1
+R2
+R1
+!s11e MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z3 d/home/tbibus/CprE381/Project1/singlecyclemips/ALUControl
+T_opt
+!s110 1741496231
+VBg[19ZTohY;KH6M8@e:1H1
+Z4 04 15 10 work tb_control_unit structural 1
+=1-0050569b588e-67cd1fa6-d1a6a-6840
+R1
+Z5 !s12f OEM100
+Z6 !s12b OEM100
+Z7 !s124 OEM100
+Z8 !s135 nogc
+o-quiet -auto_acc_if_foreign -work work
+Z9 tCvgOpt 0
+n@_opt
+Z10 OL;O;2024.2;79
+R3
+T_opt1
+!s110 1741497195
+VUK_aHlk4fd`T?hG?D476O3
+R4
+=1-0050569b588e-67cd236b-ba52e-6af2
+R1
+R5
+R6
+R7
+R8
+o-quiet -auto_acc_if_foreign -work work +acc
+R9
+n@_opt1
+R10
+Ealu_control_unit
+Z11 w1741496325
+Z12 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z13 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z14 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 12
+R3
+Z15 8/home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd
+Z16 F/home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd
+l0
+L24 1
+VN4a?D0G0g[Ce><jk=DKL<3
+!s100 YSa?ZVL9`P]ak2hhWlCRK2
+Z17 OL;C;2024.2;79
+32
+Z18 !s110 1741496337
+!i10b 1
+Z19 !s108 1741496337.000000
+Z20 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd|
+Z21 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/alu_control_unit.vhd|
+!i113 0
+Z22 o-work work
+Z23 tExplicit 1 CvgOpt 0
+Adataflow
+R12
+R13
+R14
+DEx4 work 16 alu_control_unit 0 22 N4a?D0G0g[Ce><jk=DKL<3
+!i122 12
+l143
+L141 36
+V>YzCMJP=E[gID4JPF4LL@3
+!s100 Rhgz?>d`OhOT1Bi6J7GbG0
+R17
+32
+R18
+!i10b 1
+R19
+R20
+R21
+!i113 0
+R22
+R23
+Etb_control_unit
+Z24 w1741497177
+R13
+R14
+!i122 14
+R3
+Z25 8/home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd
+Z26 F/home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd
+l0
+L21 1
+VfDe9MW=YVKf`E18ZgP2Lk0
+!s100 k1W=z@DN3P6?oabQYKoke3
+R17
+32
+Z27 !s110 1741497190
+!i10b 1
+Z28 !s108 1741497189.000000
+Z29 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd|
+Z30 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/ALUControl/tb_alu_control_unit.vhd|
+!i113 0
+R22
+R23
+Astructural
+R13
+R14
+DEx4 work 15 tb_control_unit 0 22 fDe9MW=YVKf`E18ZgP2Lk0
+!i122 14
+l49
+L26 76
+V=Um5Y`>9f`NjafPU`3k;52
+!s100 =:[kdeSPJN4A@OMB<lO;a0
+R17
+32
+R27
+!i10b 1
+R28
+R29
+R30
+!i113 0
+R22
+R23

@@ -1,0 +1,1 @@
+/usr/local/mentor/questasim/linux_x86_64/VisualizerRls/bin/viscom -nolock -quiet -jmem_size 15679776 work.tb_barrel_shifter(structural) -quiet -auto_acc_if_foreign -work work +acc -allow_unnamed -o _opt2 -id 4-7486e228ab8a-67e57ec2-7ef92-3892 +__design_bin_path+/home/tjdjakl/cpre381/singlecyclemips +__betafsm

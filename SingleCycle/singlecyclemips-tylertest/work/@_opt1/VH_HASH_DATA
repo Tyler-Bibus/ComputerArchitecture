@@ -1,0 +1,49 @@
+[N
+5
+1
+42 /home/tjdjakl/cpre381/singlecyclemips/work
+3
+5 mixed
+2
+16 tb_onebit32t1mux
+5
+10 DATA_WIDTH
+4
+9 gCLK_HPER
+]
+[G
+1
+2
+3
+1
+5
+0
+0
+8
+0
+0 0
+0
+0
+]
+[G
+1
+2
+3
+1
+4
+0
+0
+0
+0
+8 8
+-128
+-106
+-104
+0
+0
+0
+0
+0
+0
+0
+]

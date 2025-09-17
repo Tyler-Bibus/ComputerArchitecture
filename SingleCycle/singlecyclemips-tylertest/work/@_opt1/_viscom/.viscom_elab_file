@@ -1,0 +1,1 @@
+/usr/local/mentor/questasim/linux_x86_64/VisualizerRls/bin/viscom -nolock -quiet -jmem_size 15679776 work.tb_onebit32t1mux -quiet -auto_acc_if_foreign -work work +acc -allow_unnamed -o _opt1 -id 1-0050569b7f7e-67e4a278-e07b7-87f2 +__design_bin_path+/home/tjdjakl/cpre381/singlecyclemips +__betafsm

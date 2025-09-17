@@ -1,0 +1,191 @@
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+cd /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 10:13:34 on Apr 10,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity EX_MEM
+# -- Compiling architecture mixed of EX_MEM
+# End time: 10:13:34 on Apr 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 10:13:37 on Apr 10,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity ID_EX
+# -- Compiling architecture mixed of ID_EX
+# End time: 10:13:37 on Apr 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/IF_ID.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 10:13:39 on Apr 10,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/IF_ID.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity IF_ID
+# -- Compiling architecture mixed of IF_ID
+# End time: 10:13:40 on Apr 10,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/MEM_WB.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 10:13:42 on Apr 10,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/MEM_WB.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity MEM_WB
+# -- Compiling architecture mixed of MEM_WB
+# End time: 10:13:42 on Apr 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 10:32:34 on Apr 10,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity EX_MEM
+# -- Compiling architecture mixed of EX_MEM
+# End time: 10:32:34 on Apr 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/IF_ID.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:34:56 on Apr 10,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/IF_ID.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity IF_ID
+# -- Compiling architecture mixed of IF_ID
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/IF_ID.vhd(64): (vcom-1581) No feasible entries for infix operator '&'.
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/IF_ID.vhd(64): near "'": (vcom-1576) expecting ')'.
+# ** Note: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/IF_ID.vhd(75): VHDL Compiler exiting
+# End time: 11:34:56 on Apr 10,2025, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/IF_ID.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:35:22 on Apr 10,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/IF_ID.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity IF_ID
+# -- Compiling architecture mixed of IF_ID
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/IF_ID.vhd(64): near "'": syntax error
+# ** Note: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/IF_ID.vhd(75): VHDL Compiler exiting
+# End time: 11:35:22 on Apr 10,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/IF_ID.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:35:31 on Apr 10,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/IF_ID.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity IF_ID
+# -- Compiling architecture mixed of IF_ID
+# End time: 11:35:31 on Apr 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/MEM_WB.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:50:54 on Apr 10,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/MEM_WB.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity MEM_WB
+# -- Compiling architecture mixed of MEM_WB
+# ** Error: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/MEM_WB.vhd(73): near "begin": (vcom-1576) expecting IDENTIFIER.
+# ** Note: /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/MEM_WB.vhd(79): VHDL Compiler exiting
+# End time: 11:50:54 on Apr 10,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/MEM_WB.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:51:15 on Apr 10,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/MEM_WB.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity MEM_WB
+# -- Compiling architecture mixed of MEM_WB
+# End time: 11:51:15 on Apr 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:51:17 on Apr 10,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/EX_MEM.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity EX_MEM
+# -- Compiling architecture mixed of EX_MEM
+# End time: 11:51:17 on Apr 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:51:19 on Apr 10,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/ID_EX.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity ID_EX
+# -- Compiling architecture mixed of ID_EX
+# End time: 11:51:19 on Apr 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/IF_ID.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 11:51:20 on Apr 10,2025
+# vcom -reportprogress 300 -work work /home/tjdjakl/cpre381/pipelined-project/toolflow/cpre381-toolflow/cpre381-toolflow/proj/src/PipelineSoftwareDatapath/IF_ID.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package MIPS_types
+# -- Compiling entity IF_ID
+# -- Compiling architecture mixed of IF_ID
+# End time: 11:51:20 on Apr 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

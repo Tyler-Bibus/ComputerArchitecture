@@ -1,0 +1,350 @@
+m255
+K4
+z2
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+!s11e vcom 2024.2 2024.05, May 20 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z2 d/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter
+T_opt
+!s110 1743270285
+VHkUiIl2YXklZ87f7H5=Oh0
+04 17 10 work tb_barrel_shifter structural 1
+=1-0050569bb448-67e8318d-5e1c-4f60
+R1
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work +acc
+tCvgOpt 0
+n@_opt
+OL;O;2024.2;79
+Eandg2
+Z3 w1743093689
+Z4 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z5 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 49
+R2
+Z6 8/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/andg2.vhd
+Z7 F/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/andg2.vhd
+l0
+Z8 L23 1
+VQ@<<<@nlJ=eiIl4BJDFzW2
+!s100 YT?bGzEmcFo:DlnoC^B4_0
+Z9 OL;C;2024.2;79
+32
+Z10 !s110 1743270274
+!i10b 1
+Z11 !s108 1743270274.000000
+Z12 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/andg2.vhd|
+Z13 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/andg2.vhd|
+!i113 0
+Z14 o-work work
+Z15 tExplicit 1 CvgOpt 0
+Adataflow
+R4
+R5
+DEx4 work 5 andg2 0 22 Q@<<<@nlJ=eiIl4BJDFzW2
+!i122 49
+l32
+Z16 L31 6
+VJVOzCk?IH:iJ5bCRU`CK13
+!s100 I`@Z@UBObS]<7m8bPgKUS1
+R9
+32
+R10
+!i10b 1
+R11
+R12
+R13
+!i113 0
+R14
+R15
+Ebarrel_shifter
+Z17 w1743269333
+Z18 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+R4
+R5
+!i122 50
+R2
+Z19 8/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/barrel_shifter.vhd
+Z20 F/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/barrel_shifter.vhd
+l0
+L20 1
+VoVeX^oXAB2nK17<RKc8_03
+!s100 WVkJDRNAB4e127Ij?1oSR0
+R9
+32
+R10
+!i10b 1
+R11
+Z21 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/barrel_shifter.vhd|
+Z22 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/barrel_shifter.vhd|
+!i113 0
+R14
+R15
+Astructural
+R18
+R4
+R5
+DEx4 work 14 barrel_shifter 0 22 oVeX^oXAB2nK17<RKc8_03
+!i122 50
+l84
+L28 139
+VVFEfzX3UDXfZ:@d_=ARY62
+!s100 13JliaW]0leD2mn]@E7MD0
+R9
+32
+R10
+!i10b 1
+R11
+R21
+R22
+!i113 0
+R14
+R15
+Einvg
+R3
+R4
+R5
+!i122 51
+R2
+Z23 8/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/invg.vhd
+Z24 F/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/invg.vhd
+l0
+R8
+VQ?6hb9ePk@>kZZ9k]hNSO3
+!s100 _XK?_^5z0Rm1<k12?;5R?2
+R9
+32
+R10
+!i10b 1
+R11
+Z25 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/invg.vhd|
+Z26 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/invg.vhd|
+!i113 0
+R14
+R15
+Adataflow
+R4
+R5
+DEx4 work 4 invg 0 22 Q?6hb9ePk@>kZZ9k]hNSO3
+!i122 51
+l31
+L30 6
+Vch>li:oKYZkCO5]GamViK1
+!s100 bk7I76o8e1LURdoZEQb8H0
+R9
+32
+R10
+!i10b 1
+R11
+R25
+R26
+!i113 0
+R14
+R15
+Emux2t1
+Z27 w1741487914
+R18
+R4
+R5
+!i122 52
+R2
+Z28 8/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/StructMux2t1.vhd
+Z29 F/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/StructMux2t1.vhd
+l0
+R8
+V40ZjRD7_l<O5_`oEInjT[1
+!s100 J4:>Kkj3;d><FS:e:Fzmk2
+R9
+32
+R10
+!i10b 1
+R11
+Z30 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/StructMux2t1.vhd|
+Z31 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/StructMux2t1.vhd|
+!i113 0
+R14
+R15
+Astructural
+R18
+R4
+R5
+DEx4 work 6 mux2t1 0 22 40ZjRD7_l<O5_`oEInjT[1
+!i122 52
+l52
+L32 34
+VI[?bIfg1KeWFOe2Lhd]m30
+!s100 54NzS77>1mG=P0PijjNZK0
+R9
+32
+R10
+!i10b 1
+R11
+R30
+R31
+!i113 0
+R14
+R15
+Pmux_package
+R4
+R5
+!i122 53
+R3
+R2
+8/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/mux_package.vhd
+F/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/mux_package.vhd
+l0
+L4 6
+V7;8Y?d`7g`TFdPhZO82ka1
+!s100 `ZLbgjbgH5JZDoPiOc^U51
+R9
+32
+R10
+!i10b 1
+R11
+!s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/mux_package.vhd|
+!s107 /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/mux_package.vhd|
+!i113 0
+R14
+R15
+Eonebit32t1mux
+R3
+Z32 DPx4 work 11 mux_package 0 22 7;8Y?d`7g`TFdPhZO82ka1
+R18
+R4
+R5
+!i122 54
+R2
+Z33 8/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/onebit32t1mux.vhd
+Z34 F/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/onebit32t1mux.vhd
+l0
+L22 1
+Vd>Zm5@bOaB=6I52N2oXim1
+!s100 K8_m1DDCJZClV]EZ;a`230
+R9
+32
+R10
+!i10b 1
+R11
+Z35 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/onebit32t1mux.vhd|
+Z36 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/onebit32t1mux.vhd|
+!i113 0
+R14
+R15
+Adataflow
+R32
+R18
+R4
+R5
+DEx4 work 13 onebit32t1mux 0 22 d>Zm5@bOaB=6I52N2oXim1
+!i122 54
+l31
+L28 40
+V]QQgd]ZTc3lj?K9[ez:ck2
+!s100 d67E<Q[1mPSiV>nX=<:=F2
+R9
+32
+R10
+!i10b 1
+R11
+R35
+R36
+!i113 0
+R14
+R15
+Eorg2
+R3
+R4
+R5
+!i122 55
+R2
+Z37 8/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/org2.vhd
+Z38 F/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/org2.vhd
+l0
+R8
+V[C`FCj=kL0CTBYLlbjJzD3
+!s100 bGQ1F9eW^Q17OoL9h4g7z2
+R9
+32
+R10
+!i10b 1
+R11
+Z39 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/org2.vhd|
+Z40 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/org2.vhd|
+!i113 0
+R14
+R15
+Adataflow
+R4
+R5
+DEx4 work 4 org2 0 22 [C`FCj=kL0CTBYLlbjJzD3
+!i122 55
+l32
+R16
+VNHGn>Kh:]BEh4o]ImiG<d3
+!s100 h5_AzR3TdRA0a_K=dQ>mI2
+R9
+32
+R10
+!i10b 1
+R11
+R39
+R40
+!i113 0
+R14
+R15
+Etb_barrel_shifter
+Z41 w1743270258
+R18
+R4
+R5
+!i122 56
+R2
+Z42 8/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/tb_barrel_shifter.vhd
+Z43 F/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/tb_barrel_shifter.vhd
+l0
+L21 1
+V8b0S:^1>dbR6fLf[R6a1?2
+!s100 EQPQ<S[ebW7<>gUk2^KN]2
+R9
+32
+Z44 !s110 1743270275
+!i10b 1
+R11
+Z45 !s90 -reportprogress|300|-work|work|/home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/tb_barrel_shifter.vhd|
+Z46 !s107 /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/tb_barrel_shifter.vhd|
+!i113 0
+R14
+R15
+Astructural
+R18
+R4
+R5
+DEx4 work 17 tb_barrel_shifter 0 22 8b0S:^1>dbR6fLf[R6a1?2
+!i122 56
+l45
+L25 104
+Vb9IJ_71CZXXk4<A3k=UPT1
+!s100 e1QiV7BeE?CQ1R^o7T5B43
+R9
+32
+R44
+!i10b 1
+R11
+R45
+R46
+!i113 0
+R14
+R15

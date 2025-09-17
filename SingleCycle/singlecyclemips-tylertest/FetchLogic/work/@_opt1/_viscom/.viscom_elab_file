@@ -1,0 +1,1 @@
+/usr/local/mentor/questasim/linux_x86_64/VisualizerRls/bin/viscom -nolock -quiet -jmem_size 15679776 work.tb_fetch -quiet -auto_acc_if_foreign -work work -allow_unnamed -o _opt1 -id 1-0050569bcccc-67db43ce-cef34-623f +__design_bin_path+/home/tbibus/CprE381/Project1/singlecyclemips/FetchLogic

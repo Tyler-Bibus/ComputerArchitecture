@@ -1,0 +1,115 @@
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+vsim work.tb_alu -voptargs=+acc
+# vsim work.tb_alu -voptargs="+acc" 
+# Start time: 18:37:38 on Mar 29,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.tb_alu(behavior)#1
+# Loading ieee.numeric_std(body)
+# Loading work.mux_package
+# Loading work.alu(mixed)#1
+# Loading work.andg2(dataflow)#1
+# Loading work.org2(dataflow)#1
+# Loading work.invg(dataflow)#1
+# Loading work.xorg2(dataflow)#1
+# Loading work.addsub(structural)#1
+# Loading work.onecomp(structural)#1
+# Loading work.mux2t1_n(structural)#1
+# Loading work.mux2t1(structural)#1
+# Loading work.rippleadder(structural)#1
+# Loading work.fulladder(structural)#1
+# Loading work.mux_4(dataflow)#1
+# Loading work.barrel_shifter(structural)#1
+# Loading work.onebit32t1mux(dataflow)#1
+# Loading work.mux_8(dataflow)#1
+add wave -position insertpoint  \
+sim:/tb_alu/s_zero \
+sim:/tb_alu/s_shiftDir \
+sim:/tb_alu/s_shiftArith \
+sim:/tb_alu/s_shiftAmt \
+sim:/tb_alu/s_sel \
+sim:/tb_alu/s_RST \
+sim:/tb_alu/s_output \
+sim:/tb_alu/s_input2 \
+sim:/tb_alu/s_input1 \
+sim:/tb_alu/s_CLK \
+sim:/tb_alu/s_addSub \
+sim:/tb_alu/N \
+sim:/tb_alu/gCLK_HPER \
+sim:/tb_alu/cCLK_PER
+run 12000
+vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALU/tb_alu.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 18:41:55 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/ALU/tb_alu.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity tb_alu
+# -- Compiling architecture behavior of tb_alu
+# End time: 18:41:55 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+restart
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.tb_alu(behavior)#1
+# Loading ieee.numeric_std(body)
+# Loading work.mux_package
+# Loading work.alu(mixed)#1
+# Loading work.andg2(dataflow)#1
+# Loading work.org2(dataflow)#1
+# Loading work.invg(dataflow)#1
+# Loading work.xorg2(dataflow)#1
+# Loading work.addsub(structural)#1
+# Loading work.onecomp(structural)#1
+# Loading work.mux2t1_n(structural)#1
+# Loading work.mux2t1(structural)#1
+# Loading work.rippleadder(structural)#1
+# Loading work.fulladder(structural)#1
+# Loading work.mux_4(dataflow)#1
+# Loading work.barrel_shifter(structural)#1
+# Loading work.onebit32t1mux(dataflow)#1
+# Loading work.mux_8(dataflow)#1
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+# End time: 18:52:27 on Mar 29,2025, Elapsed time: 0:14:49
+# Errors: 0, Warnings: 1

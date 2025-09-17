@@ -1,0 +1,1 @@
+/usr/local/mentor/questasim/linux_x86_64/VisualizerRls/bin/viscom -nolock -quiet -jmem_size 15679776 work.tb_alu -quiet -auto_acc_if_foreign -work work -allow_unnamed -o _opt1 -id 1-0050569b11d0-67dc4f28-977c3-4b07 +__design_bin_path+/home/tbibus/CprE381/Project1/singlecyclemips/ALU

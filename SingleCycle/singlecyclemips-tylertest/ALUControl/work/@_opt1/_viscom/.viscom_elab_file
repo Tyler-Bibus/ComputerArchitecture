@@ -1,0 +1,1 @@
+/usr/local/mentor/questasim/linux_x86_64/VisualizerRls/bin/viscom -nolock -quiet -jmem_size 16072992 work.tb_control_unit -quiet -auto_acc_if_foreign -work work +acc -allow_unnamed -o _opt1 -id 1-0050569b588e-67cd236b-ba52e-6af2 +__design_bin_path+/home/tbibus/CprE381/Project1/singlecyclemips/ALUControl +__betafsm

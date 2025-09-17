@@ -1,0 +1,1122 @@
+m255
+K4
+z2
+Z0 !s12c _opt2
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+Z2 !s12c _opt1
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+Z3 !s12c _opt
+R1
+R2
+R1
+R3
+R1
+!s11e vcom 2024.2 2024.05, May 20 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z4 d/home/tjdjakl/cpre381/singlecyclemips
+T_opt
+!s110 1741880140
+VXIgjd>e:HY`z3RAIo9JVK3
+04 15 10 work tb_control_unit structural 1
+=1-7486e228ab8a-67d2fb4b-d9507-2abd
+R1
+Z5 !s12f OEM100
+Z6 !s12b OEM100
+Z7 !s124 OEM100
+Z8 !s135 nogc
+Z9 o-quiet -auto_acc_if_foreign -work work +acc
+Z10 tCvgOpt 0
+n@_opt
+Z11 OL;O;2024.2;79
+R4
+T_opt1
+!s110 1743037049
+VQGIf@UJ1IL^THEOIl8QRX0
+04 16 5 work tb_onebit32t1mux mixed 1
+=1-0050569b7f7e-67e4a278-e07b7-87f2
+R1
+R5
+R6
+R7
+R8
+R9
+R10
+n@_opt1
+R11
+R4
+T_opt2
+!s110 1743093442
+VYKEIWja?WM1PKZf26j=@D2
+04 17 10 work tb_barrel_shifter structural 1
+=4-7486e228ab8a-67e57ec2-7ef92-3892
+R1
+R5
+R6
+R7
+R8
+R9
+R10
+n@_opt2
+R11
+R4
+Eaddsub
+Z12 w1740677117
+Z13 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z14 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z15 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 0
+R4
+Z16 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/addsub.vhd
+Z17 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/addsub.vhd
+l0
+Z18 L23 1
+VUXc=bgnoKbbi><`Fg3LkH3
+!s100 @fHebFFVY?7WPCh9VTj<:2
+Z19 OL;C;2024.2;79
+32
+Z20 !s110 1741215912
+!i10b 1
+Z21 !s108 1741215912.000000
+Z22 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/addsub.vhd|
+Z23 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/addsub.vhd|
+!i113 0
+Z24 o-work work
+Z25 tExplicit 1 CvgOpt 0
+Astructural
+R13
+R14
+R15
+DEx4 work 6 addsub 0 22 UXc=bgnoKbbi><`Fg3LkH3
+!i122 0
+l59
+L32 49
+Vg<W8I9l8]O7TD[b>50m2<0
+!s100 UQKgO88Rma[Fh:m>Sjk;02
+R19
+32
+R20
+!i10b 1
+R21
+R22
+R23
+!i113 0
+R24
+R25
+Eandg2
+R12
+R14
+R15
+!i122 2
+R4
+Z26 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/andg2.vhd
+Z27 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/andg2.vhd
+l0
+R18
+VQ@<<<@nlJ=eiIl4BJDFzW2
+!s100 YT?bGzEmcFo:DlnoC^B4_0
+R19
+32
+R20
+!i10b 1
+R21
+Z28 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/andg2.vhd|
+Z29 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/andg2.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R14
+R15
+DEx4 work 5 andg2 0 22 Q@<<<@nlJ=eiIl4BJDFzW2
+!i122 2
+l32
+Z30 L31 6
+VJVOzCk?IH:iJ5bCRU`CK13
+!s100 I`@Z@UBObS]<7m8bPgKUS1
+R19
+32
+R20
+!i10b 1
+R21
+R28
+R29
+!i113 0
+R24
+R25
+Ebarrel_shifter
+Z31 w1743093428
+Z32 DPx4 work 11 mux_package 0 22 C:bl1H6fP?FCkS6JVS6o_1
+R13
+R14
+R15
+!i122 115
+R4
+Z33 8/home/tjdjakl/cpre381/singlecyclemips/BarrelShifter/barrel_shifter.vhd
+Z34 F/home/tjdjakl/cpre381/singlecyclemips/BarrelShifter/barrel_shifter.vhd
+l0
+Z35 L20 1
+V_mGLe6Wf9YE^WKI1V`gDJ2
+!s100 NUT1TP3]OUHK26Mz797Ia0
+R19
+32
+Z36 !s110 1743093437
+!i10b 1
+Z37 !s108 1743093437.000000
+Z38 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/BarrelShifter/barrel_shifter.vhd|
+Z39 !s107 /home/tjdjakl/cpre381/singlecyclemips/BarrelShifter/barrel_shifter.vhd|
+!i113 0
+R24
+Z40 tExplicit 1 NoCoverage 1 CvgOpt 0
+Astructural
+R32
+R13
+R14
+R15
+DEx4 work 14 barrel_shifter 0 22 _mGLe6Wf9YE^WKI1V`gDJ2
+!i122 115
+l87
+L28 145
+Vj`^aQ6[bFY948=13>K>9d3
+!s100 zHM<cHOV;C;7elDgfn3<B1
+R19
+32
+R36
+!i10b 1
+R37
+R38
+R39
+!i113 0
+R24
+R40
+Econtrol_unit
+Z41 w1741879965
+R32
+R13
+R14
+R15
+!i122 21
+R4
+Z42 8/home/tjdjakl/cpre381/singlecyclemips/ControlUnit/control_unit.vhd
+Z43 F/home/tjdjakl/cpre381/singlecyclemips/ControlUnit/control_unit.vhd
+l0
+R35
+V66DMTiH=O3Cd;k=n>R_UZ2
+!s100 iYmfCCNk_76[I<Vk0:DGU0
+R19
+32
+Z44 !s110 1741880089
+!i10b 1
+Z45 !s108 1741880089.000000
+Z46 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/ControlUnit/control_unit.vhd|
+Z47 !s107 /home/tjdjakl/cpre381/singlecyclemips/ControlUnit/control_unit.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R32
+R13
+R14
+R15
+DEx4 work 12 control_unit 0 22 66DMTiH=O3Cd;k=n>R_UZ2
+!i122 21
+l115
+L113 22
+V4<dDceScXnIAh[5WGn:Jb0
+!s100 SI[3^ePP0GKKmCdLJ@hRO2
+R19
+32
+R44
+!i10b 1
+R45
+R46
+R47
+!i113 0
+R24
+R25
+Edffg
+R12
+R14
+R15
+!i122 1
+R4
+Z48 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/dffg.vhd
+Z49 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/dffg.vhd
+l0
+R18
+V<]b9Vm3e`GAN;Cnj:57L>2
+!s100 T4gcXQGMCgKJbn8XhBM;b0
+R19
+32
+R20
+!i10b 1
+R21
+Z50 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/dffg.vhd|
+Z51 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/dffg.vhd|
+!i113 0
+R24
+R25
+Amixed
+R14
+R15
+DEx4 work 4 dffg 0 22 <]b9Vm3e`GAN;Cnj:57L>2
+!i122 1
+l37
+L33 29
+V`CHXPZKVEek`3gFWL_zFm2
+!s100 iOdlTUid@@]UimFK_53^C1
+R19
+32
+R20
+!i10b 1
+R21
+R50
+R51
+!i113 0
+R24
+R25
+Eextender
+R12
+R13
+R14
+R15
+!i122 3
+R4
+Z52 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/extender.vhd
+Z53 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/extender.vhd
+l0
+L10 1
+VRM733zZ=BIQiSPD7cm]IM0
+!s100 ^5J9c]lATdLP9UK^CCXf`1
+R19
+32
+Z54 !s110 1741215913
+!i10b 1
+R21
+Z55 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/extender.vhd|
+Z56 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/extender.vhd|
+!i113 0
+R24
+R25
+Abehavior
+R13
+R14
+R15
+DEx4 work 8 extender 0 22 RM733zZ=BIQiSPD7cm]IM0
+!i122 3
+l23
+L21 7
+V:b0fJO[9fhZl`Ee@B671a3
+!s100 bl[G0U73fMof;;TXkm?CV2
+R19
+32
+R54
+!i10b 1
+R21
+R55
+R56
+!i113 0
+R24
+R25
+Efive_decoder
+R12
+R14
+R15
+!i122 4
+R4
+Z57 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/Five_Decoder.vhd
+Z58 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/Five_Decoder.vhd
+l0
+L19 1
+V7P6>z11]fenY];B`24ELQ3
+!s100 ML=IXS_YE1E`QOf03k7LV0
+R19
+32
+R54
+!i10b 1
+Z59 !s108 1741215913.000000
+Z60 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/Five_Decoder.vhd|
+Z61 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/Five_Decoder.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R14
+R15
+DEx4 work 12 five_decoder 0 22 7P6>z11]fenY];B`24ELQ3
+!i122 4
+l31
+L27 38
+VHdWR:T<D8O67AP_hLMQ:g3
+!s100 ;bgo^^=>zGG@;A0mO]@=c2
+R19
+32
+R54
+!i10b 1
+R59
+R60
+R61
+!i113 0
+R24
+R25
+Efulladder
+R12
+R13
+R14
+R15
+!i122 5
+R4
+Z62 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/fulladder.vhd
+Z63 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/fulladder.vhd
+l0
+R18
+V?hmdR1LzUn]2S:jA>:^ge2
+!s100 kVc>^[B@S5V`8JShOf>L<3
+R19
+32
+R54
+!i10b 1
+R59
+Z64 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/fulladder.vhd|
+Z65 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/fulladder.vhd|
+!i113 0
+R24
+R25
+Astructural
+R13
+R14
+R15
+DEx4 work 9 fulladder 0 22 ?hmdR1LzUn]2S:jA>:^ge2
+!i122 5
+l57
+L31 58
+VkQm:3[FQ5DLTJ?6Q25TEl2
+!s100 m82h:g`m@XHI3:5_^jUJU3
+R19
+32
+R54
+!i10b 1
+R59
+R64
+R65
+!i113 0
+R24
+R25
+Einvg
+R12
+R14
+R15
+!i122 6
+R4
+Z66 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/invg.vhd
+Z67 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/invg.vhd
+l0
+R18
+VQ?6hb9ePk@>kZZ9k]hNSO3
+!s100 _XK?_^5z0Rm1<k12?;5R?2
+R19
+32
+R54
+!i10b 1
+R59
+Z68 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/invg.vhd|
+Z69 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/invg.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R14
+R15
+DEx4 work 4 invg 0 22 Q?6hb9ePk@>kZZ9k]hNSO3
+!i122 6
+l31
+L30 6
+Vch>li:oKYZkCO5]GamViK1
+!s100 bk7I76o8e1LURdoZEQb8H0
+R19
+32
+R54
+!i10b 1
+R59
+R68
+R69
+!i113 0
+R24
+R25
+Emem
+R12
+R13
+R14
+R15
+!i122 7
+R4
+Z70 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/mem.vhd
+Z71 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/mem.vhd
+l0
+L8 1
+VzegDiVU0L6e3Q5M]C_M8[2
+!s100 O6z`=S=@icKU;WF@cQ>fM2
+R19
+32
+R54
+!i10b 1
+R59
+Z72 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/mem.vhd|
+Z73 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/mem.vhd|
+!i113 0
+R24
+R25
+Artl
+R13
+R14
+R15
+DEx4 work 3 mem 0 22 zegDiVU0L6e3Q5M]C_M8[2
+!i122 7
+l36
+L26 24
+VP=VQCffIDS5>kE^Dnn;KR2
+!s100 1?7AX[AM8>nc0X]R9AZF82
+R19
+32
+R54
+!i10b 1
+R59
+R72
+R73
+!i113 0
+R24
+R25
+Emux2t1
+R12
+R13
+R14
+R15
+!i122 15
+R4
+Z74 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/StructMux2t1.vhd
+Z75 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/StructMux2t1.vhd
+l0
+R18
+V40ZjRD7_l<O5_`oEInjT[1
+!s100 J4:>Kkj3;d><FS:e:Fzmk2
+R19
+32
+R54
+!i10b 1
+R59
+Z76 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/StructMux2t1.vhd|
+Z77 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/StructMux2t1.vhd|
+!i113 0
+R24
+R25
+Astructural
+R13
+R14
+R15
+DEx4 work 6 mux2t1 0 22 40ZjRD7_l<O5_`oEInjT[1
+!i122 15
+l52
+L32 34
+VI[?bIfg1KeWFOe2Lhd]m30
+!s100 54NzS77>1mG=P0PijjNZK0
+R19
+32
+R54
+!i10b 1
+R59
+R76
+R77
+!i113 0
+R24
+R25
+Emux2t1_n
+R12
+R14
+R15
+!i122 9
+R4
+Z78 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/mux2t1_N.vhd
+Z79 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/mux2t1_N.vhd
+l0
+Z80 L21 1
+VFY=Tc@WO1TP4Z42>dBMei3
+!s100 BKZeKCAB2i6lge3>7TA3d3
+R19
+32
+R54
+!i10b 1
+R59
+Z81 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/mux2t1_N.vhd|
+Z82 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/mux2t1_N.vhd|
+!i113 0
+R24
+R25
+Astructural
+R14
+R15
+DEx4 work 8 mux2t1_n 0 22 FY=Tc@WO1TP4Z42>dBMei3
+!i122 9
+l39
+L30 21
+V42CUQBzm6g@LDm29Dc=NM3
+!s100 W>5MMWO2LBg`K8[P>h>Ye1
+R19
+32
+R54
+!i10b 1
+R59
+R81
+R82
+!i113 0
+R24
+R25
+Pmux_package
+R14
+R15
+!i122 10
+R12
+R4
+8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/mux_package.vhd
+F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/mux_package.vhd
+l0
+L4 3
+VC:bl1H6fP?FCkS6JVS6o_1
+!s100 abi6YNh9R=;dOL;5zY<zo3
+R19
+32
+R54
+!i10b 1
+R59
+!s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/mux_package.vhd|
+!s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/mux_package.vhd|
+!i113 0
+R24
+R25
+Eonebit32t1mux
+Z83 w1743025276
+R32
+R13
+R14
+R15
+!i122 85
+R4
+Z84 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/onebit32t1mux.vhd
+Z85 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/onebit32t1mux.vhd
+l0
+Z86 L22 1
+VH[P_V_;<A=VSBNUeh:eSU3
+!s100 K8_m1DDCJZClV]EZ;a`230
+R19
+32
+Z87 !s110 1743036996
+!i10b 1
+Z88 !s108 1743036996.000000
+Z89 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/onebit32t1mux.vhd|
+Z90 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/onebit32t1mux.vhd|
+!i113 0
+R24
+R40
+Adataflow
+R32
+R13
+R14
+R15
+DEx4 work 13 onebit32t1mux 0 22 H[P_V_;<A=VSBNUeh:eSU3
+!i122 85
+l31
+L28 40
+V`nkS;m5EI>Ha@m_7[7SNE2
+!s100 d67E<Q[1mPSiV>nX=<:=F2
+R19
+32
+R87
+!i10b 1
+R88
+R89
+R90
+!i113 0
+R24
+R40
+Eonecomp
+R12
+R13
+R14
+R15
+!i122 11
+R4
+Z91 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/oneComp.vhd
+Z92 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/oneComp.vhd
+l0
+R18
+VlfN7YeT`]7QPDbdYgnV6U1
+!s100 h[9P3SLW8a7a?U^I683HN2
+R19
+32
+R54
+!i10b 1
+R59
+Z93 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/oneComp.vhd|
+Z94 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/oneComp.vhd|
+!i113 0
+R24
+R25
+Astructural
+R13
+R14
+R15
+DEx4 work 7 onecomp 0 22 lfN7YeT`]7QPDbdYgnV6U1
+!i122 11
+l37
+L30 16
+VT06F:=j4ddQh`<k:W?Yac2
+!s100 I3ROf]3j8BFGCi_XIG30Z0
+R19
+32
+R54
+!i10b 1
+R59
+R93
+R94
+!i113 0
+R24
+R25
+Eorg2
+R12
+R14
+R15
+!i122 12
+R4
+Z95 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/org2.vhd
+Z96 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/org2.vhd
+l0
+R18
+V[C`FCj=kL0CTBYLlbjJzD3
+!s100 bGQ1F9eW^Q17OoL9h4g7z2
+R19
+32
+R54
+!i10b 1
+R59
+Z97 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/org2.vhd|
+Z98 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/org2.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R14
+R15
+DEx4 work 4 org2 0 22 [C`FCj=kL0CTBYLlbjJzD3
+!i122 12
+l32
+R30
+VNHGn>Kh:]BEh4o]ImiG<d3
+!s100 h5_AzR3TdRA0a_K=dQ>mI2
+R19
+32
+R54
+!i10b 1
+R59
+R97
+R98
+!i113 0
+R24
+R25
+Ereg_file
+R12
+R32
+R13
+R14
+R15
+!i122 13
+R4
+Z99 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/reg_file.vhd
+Z100 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/reg_file.vhd
+l0
+R35
+VlQok`cPZEjFzaLEWmOWIB0
+!s100 H`9YPkA?QYPU_VAz@cHdJ2
+R19
+32
+R54
+!i10b 1
+R59
+Z101 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/reg_file.vhd|
+Z102 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/reg_file.vhd|
+!i113 0
+R24
+R25
+Amixed
+R32
+R13
+R14
+R15
+DEx4 work 8 reg_file 0 22 lQok`cPZEjFzaLEWmOWIB0
+!i122 13
+l66
+L31 82
+Vgzi9<IREGG_f:_^>D2Dn52
+!s100 4nRlT@XG<90DCng9;8OVB3
+R19
+32
+R54
+!i10b 1
+R59
+R101
+R102
+!i113 0
+R24
+R25
+Ereg_n
+R12
+R14
+R15
+!i122 14
+R4
+Z103 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/reg_N.vhd
+Z104 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/reg_N.vhd
+l0
+L18 1
+V9_[a=jdKhOe`@kY692SUI0
+!s100 P_GmDO8o@EH[CASNe3l5<1
+R19
+32
+R54
+!i10b 1
+R59
+Z105 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/reg_N.vhd|
+Z106 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/reg_N.vhd|
+!i113 0
+R24
+R25
+Amixed
+R14
+R15
+DEx4 work 5 reg_n 0 22 9_[a=jdKhOe`@kY692SUI0
+!i122 14
+l38
+L28 24
+V1Hb:ZA[MU=K8Tj@i[Za[Q0
+!s100 KFgQ3T0H8l1f5FWzhWFmU0
+R19
+32
+R54
+!i10b 1
+R59
+R105
+R106
+!i113 0
+R24
+R25
+Erippleadder
+R12
+R13
+R14
+R15
+!i122 8
+R4
+Z107 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/rippleadder.vhd
+Z108 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/rippleadder.vhd
+l0
+R18
+Vbn36UieF?@16NCBOCmiPj2
+!s100 1XUM>]>8zn8CBgUPmD8aJ1
+R19
+32
+R54
+!i10b 1
+R59
+Z109 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/rippleadder.vhd|
+Z110 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/rippleadder.vhd|
+!i113 0
+R24
+R25
+Astructural
+R13
+R14
+R15
+DEx4 work 11 rippleadder 0 22 bn36UieF?@16NCBOCmiPj2
+!i122 8
+l43
+L32 40
+V@m]C1VCImm_2RR3KY[AEz0
+!s100 X0^MEgj<bJjR9TlZ]R===2
+R19
+32
+R54
+!i10b 1
+R59
+R109
+R110
+!i113 0
+R24
+R25
+Etb_barrel_shifter
+Z111 w1743092753
+R13
+R14
+R15
+!i122 116
+R4
+Z112 8/home/tjdjakl/cpre381/singlecyclemips/BarrelShifter/tb_barrel_shifter.vhd
+Z113 F/home/tjdjakl/cpre381/singlecyclemips/BarrelShifter/tb_barrel_shifter.vhd
+l0
+R80
+Vzi27oLh26X5?8ESezCfmm0
+!s100 EQPQ<S[ebW7<>gUk2^KN]2
+R19
+32
+Z114 !s110 1743179865
+!i10b 1
+Z115 !s108 1743179865.000000
+Z116 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/BarrelShifter/tb_barrel_shifter.vhd|
+Z117 !s107 /home/tjdjakl/cpre381/singlecyclemips/BarrelShifter/tb_barrel_shifter.vhd|
+!i113 0
+R24
+R40
+Astructural
+R13
+R14
+R15
+Z118 DEx4 work 17 tb_barrel_shifter 0 22 zi27oLh26X5?8ESezCfmm0
+!i122 116
+l45
+Z119 L25 94
+Z120 VoE2IQHZkNLjJ81QG8K0Ig1
+Z121 !s100 O8[PznmJ9aDXY_48F`GX33
+R19
+32
+R114
+!i10b 1
+R115
+R116
+R117
+!i113 0
+R24
+R40
+Etb_control_unit
+Z122 w1741880078
+R14
+R15
+!i122 22
+R4
+Z123 8/home/tjdjakl/cpre381/singlecyclemips/ControlUnit/tb_control_unit.vhd
+Z124 F/home/tjdjakl/cpre381/singlecyclemips/ControlUnit/tb_control_unit.vhd
+l0
+R80
+VfDe9MW=YVKf`E18ZgP2Lk0
+!s100 k1W=z@DN3P6?oabQYKoke3
+R19
+32
+Z125 !s110 1741880092
+!i10b 1
+Z126 !s108 1741880092.000000
+Z127 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/ControlUnit/tb_control_unit.vhd|
+Z128 !s107 /home/tjdjakl/cpre381/singlecyclemips/ControlUnit/tb_control_unit.vhd|
+!i113 0
+R24
+R25
+Astructural
+R14
+R15
+DEx4 work 15 tb_control_unit 0 22 fDe9MW=YVKf`E18ZgP2Lk0
+!i122 22
+l53
+L26 64
+ViXc^kDcSD>b?HGo3DP5DI3
+!s100 04VFD3L[He:UC1cBIPZL52
+R19
+32
+R125
+!i10b 1
+R126
+R127
+R128
+!i113 0
+R24
+R25
+Etb_decoder5t32
+w1741222167
+R14
+R15
+!i122 19
+R4
+R123
+R124
+l0
+R80
+V_67HiALA293Q6ejSCO5Ni1
+!s100 f5X_Cb_?>olOdm`f:4:b:1
+R19
+32
+!s110 1741222183
+!i10b 1
+!s108 1741222182.000000
+R127
+R128
+!i113 0
+R24
+R25
+Etb_onebit32t1mux
+Z129 w1743037033
+R13
+R14
+R15
+!i122 88
+R4
+Z130 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/tb_onebit32t1mux.vhd
+Z131 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/tb_onebit32t1mux.vhd
+l0
+R86
+V_D4A>lz3GDh7>g_cM<g?j1
+!s100 @gbehPG5@mi0fI9W5aHXN2
+R19
+32
+Z132 !s110 1743037034
+!i10b 1
+Z133 !s108 1743037034.000000
+Z134 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/tb_onebit32t1mux.vhd|
+Z135 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/tb_onebit32t1mux.vhd|
+!i113 0
+R24
+R40
+Amixed
+R13
+R14
+R15
+DEx4 work 16 tb_onebit32t1mux 0 22 _D4A>lz3GDh7>g_cM<g?j1
+!i122 88
+l53
+L27 139
+VjNDYT2@8JNHABnNnmz76R2
+!s100 52M_B0J6eB4IXB`5Cd_HY2
+R19
+32
+R132
+!i10b 1
+R133
+R134
+R135
+!i113 0
+R24
+R40
+Exorg2
+R12
+R14
+R15
+!i122 16
+R4
+Z136 8/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/xorg2.vhd
+Z137 F/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/xorg2.vhd
+l0
+R18
+V;hb`C0MKik;h36`3`SzM60
+!s100 [hI[mXFH4_j16U;>U1Lfn2
+R19
+32
+R54
+!i10b 1
+R59
+Z138 !s90 -reportprogress|300|-work|work|/home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/xorg2.vhd|
+Z139 !s107 /home/tjdjakl/cpre381/singlecyclemips/initialDatapathFiles/xorg2.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R14
+R15
+DEx4 work 5 xorg2 0 22 ;hb`C0MKik;h36`3`SzM60
+!i122 16
+l32
+R30
+VbmLohbkYjJQ`?EHUY>LoL1
+!s100 Z6[FAPS4fBLB`F?OO<AY72
+R19
+32
+R54
+!i10b 1
+R59
+R138
+R139
+!i113 0
+R24
+R25

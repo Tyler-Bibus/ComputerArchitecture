@@ -1,0 +1,133 @@
+# //  Questa Sim-64
+# //  Version 2024.2 linux_x86_64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+vcom -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/andg2.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 12:44:34 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/andg2.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity andg2
+# -- Compiling architecture dataflow of andg2
+# End time: 12:44:34 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/barrel_shifter.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 12:44:34 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/barrel_shifter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity barrel_shifter
+# -- Compiling architecture structural of barrel_shifter
+# End time: 12:44:34 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/invg.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 12:44:34 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/invg.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity invg
+# -- Compiling architecture dataflow of invg
+# End time: 12:44:34 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/StructMux2t1.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 12:44:34 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/StructMux2t1.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity mux2t1
+# -- Compiling architecture structural of mux2t1
+# End time: 12:44:34 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/mux_package.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 12:44:34 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/mux_package.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling package mux_package
+# End time: 12:44:34 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/onebit32t1mux.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 12:44:34 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/onebit32t1mux.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package mux_package
+# -- Compiling entity onebit32t1mux
+# -- Compiling architecture dataflow of onebit32t1mux
+# End time: 12:44:34 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/org2.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 12:44:34 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/org2.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity org2
+# -- Compiling architecture dataflow of org2
+# End time: 12:44:34 on Mar 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vcom -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/tb_barrel_shifter.vhd
+# QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 12:44:34 on Mar 29,2025
+# vcom -reportprogress 300 -work work /home/tbibus/CprE381/Project1/singlecyclemips/BarrelShifter/tb_barrel_shifter.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity tb_barrel_shifter
+# -- Compiling architecture structural of tb_barrel_shifter
+# End time: 12:44:35 on Mar 29,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vsim work.tb_barrel_shifter -voptargs=+acc
+# vsim work.tb_barrel_shifter -voptargs="+acc" 
+# Start time: 12:44:44 on Mar 29,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.tb_barrel_shifter(structural)#1
+# Loading work.barrel_shifter(structural)#1
+# Loading work.mux_package
+# Loading work.onebit32t1mux(dataflow)#1
+# Loading work.mux2t1(structural)#1
+# Loading work.invg(dataflow)#1
+# Loading work.andg2(dataflow)#1
+# Loading work.org2(dataflow)#1
+add wave -position insertpoint  \
+sim:/tb_barrel_shifter/s_sh_dir \
+sim:/tb_barrel_shifter/s_sh_arith \
+sim:/tb_barrel_shifter/s_sh_amt \
+sim:/tb_barrel_shifter/s_data_out \
+sim:/tb_barrel_shifter/s_data_in
+run 800
+# End time: 12:46:28 on Mar 29,2025, Elapsed time: 0:01:44
+# Errors: 0, Warnings: 1

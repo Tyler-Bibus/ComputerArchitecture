@@ -1,0 +1,103 @@
+
+#
+# CprE 381 toolflow Timing dump
+#
+
+FMax: 55.07mhz Clk Constraint: 20.00ns Slack: 1.84ns
+
+The path is given below
+
+ ===================================================================
+ From Node    : ID_EX:Pipeline_ID_EX|reg_N:reg_ALUOp|dffg:\G_NBit_dff:4:DFFS|s_Q
+ To Node      : EX_MEM:Pipeline_EX_MEM|dffg:reg_Branch|s_Q
+ Launch Clock : iCLK
+ Latch Clock  : iCLK
+ Data Arrival Path:
+ Total (ns)  Incr (ns)     Type  Element
+ ==========  ========= ==  ====  ===================================
+      0.000      0.000           launch edge time
+      3.052      3.052  R        clock network delay
+      3.284      0.232     uTco  ID_EX:Pipeline_ID_EX|reg_N:reg_ALUOp|dffg:\G_NBit_dff:4:DFFS|s_Q
+      3.284      0.000 FF  CELL  Pipeline_ID_EX|reg_ALUOp|\G_NBit_dff:4:DFFS|s_Q|q
+      3.681      0.397 FF    IC  Pipeline_EX_Stage|aluControl|o_AddSub~0|dataa
+      4.058      0.377 FR  CELL  Pipeline_EX_Stage|aluControl|o_AddSub~0|combout
+      4.318      0.260 RR    IC  Pipeline_EX_Stage|aluControl|o_AddSub~1|dataa
+      4.735      0.417 RR  CELL  Pipeline_EX_Stage|aluControl|o_AddSub~1|combout
+      5.433      0.698 RR    IC  Pipeline_EX_Stage|aluControl|o_AddSub~3|datac
+      5.720      0.287 RR  CELL  Pipeline_EX_Stage|aluControl|o_AddSub~3|combout
+      6.287      0.567 RR    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:1:RIPADD|carryOut|o_F~1|dataa
+      6.669      0.382 RF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:1:RIPADD|carryOut|o_F~1|combout
+      6.907      0.238 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:2:RIPADD|carryOut|o_F~0|datad
+      7.032      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:2:RIPADD|carryOut|o_F~0|combout
+      7.287      0.255 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:3:RIPADD|carryOut|o_F~0|datac
+      7.568      0.281 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:3:RIPADD|carryOut|o_F~0|combout
+      7.818      0.250 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:4:RIPADD|carryOut|o_F~0|datad
+      7.943      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:4:RIPADD|carryOut|o_F~0|combout
+      8.197      0.254 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:5:RIPADD|carryOut|o_F~0|datac
+      8.478      0.281 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:5:RIPADD|carryOut|o_F~0|combout
+      8.728      0.250 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:6:RIPADD|carryOut|o_F~0|datad
+      8.853      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:6:RIPADD|carryOut|o_F~0|combout
+      9.109      0.256 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:7:RIPADD|carryOut|o_F~0|datac
+      9.390      0.281 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:7:RIPADD|carryOut|o_F~0|combout
+      9.627      0.237 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:8:RIPADD|carryOut|o_F~0|datad
+      9.752      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:8:RIPADD|carryOut|o_F~0|combout
+     10.002      0.250 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:9:RIPADD|carryOut|o_F~0|datad
+     10.127      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:9:RIPADD|carryOut|o_F~0|combout
+     10.376      0.249 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:10:RIPADD|carryOut|o_F~0|datad
+     10.501      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:10:RIPADD|carryOut|o_F~0|combout
+     10.759      0.258 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:11:RIPADD|carryOut|o_F~0|datac
+     11.040      0.281 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:11:RIPADD|carryOut|o_F~0|combout
+     11.295      0.255 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:12:RIPADD|carryOut|o_F~0|datac
+     11.576      0.281 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:12:RIPADD|carryOut|o_F~0|combout
+     11.975      0.399 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:13:RIPADD|carryOut|o_F~0|datad
+     12.100      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:13:RIPADD|carryOut|o_F~0|combout
+     12.351      0.251 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:14:RIPADD|carryOut|o_F~0|datad
+     12.476      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:14:RIPADD|carryOut|o_F~0|combout
+     12.903      0.427 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:15:RIPADD|carryOut|o_F~0|datad
+     13.028      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:15:RIPADD|carryOut|o_F~0|combout
+     13.283      0.255 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:16:RIPADD|carryOut|o_F~0|datac
+     13.564      0.281 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:16:RIPADD|carryOut|o_F~0|combout
+     13.817      0.253 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:17:RIPADD|carryOut|o_F~0|datad
+     13.942      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:17:RIPADD|carryOut|o_F~0|combout
+     14.192      0.250 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:18:RIPADD|carryOut|o_F~0|datad
+     14.317      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:18:RIPADD|carryOut|o_F~0|combout
+     14.573      0.256 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:19:RIPADD|carryOut|o_F~0|datac
+     14.854      0.281 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:19:RIPADD|carryOut|o_F~0|combout
+     15.105      0.251 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:20:RIPADD|carryOut|o_F~0|datad
+     15.230      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:20:RIPADD|carryOut|o_F~0|combout
+     15.481      0.251 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:21:RIPADD|carryOut|o_F~0|datad
+     15.606      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:21:RIPADD|carryOut|o_F~0|combout
+     15.863      0.257 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:22:RIPADD|carryOut|o_F~0|datac
+     16.144      0.281 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:22:RIPADD|carryOut|o_F~0|combout
+     16.399      0.255 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:23:RIPADD|carryOut|o_F~0|datac
+     16.680      0.281 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:23:RIPADD|carryOut|o_F~0|combout
+     16.930      0.250 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:24:RIPADD|carryOut|o_F~0|datad
+     17.055      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:24:RIPADD|carryOut|o_F~0|combout
+     17.311      0.256 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:25:RIPADD|carryOut|o_F~0|datac
+     17.592      0.281 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:25:RIPADD|carryOut|o_F~0|combout
+     17.842      0.250 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:26:RIPADD|carryOut|o_F~0|datad
+     17.967      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:26:RIPADD|carryOut|o_F~0|combout
+     18.218      0.251 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:27:RIPADD|carryOut|o_F~0|datad
+     18.343      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:27:RIPADD|carryOut|o_F~0|combout
+     18.594      0.251 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:28:RIPADD|carryOut|o_F~0|datad
+     18.719      0.125 FF  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:28:RIPADD|carryOut|o_F~0|combout
+     19.466      0.747 FF    IC  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:29:RIPADD|sxor|o_F|datab
+     19.907      0.441 FR  CELL  Pipeline_EX_Stage|aluUnit|ADD_SUB_UNIT|ripadder|\G_NBit_rippleadder:29:RIPADD|sxor|o_F|combout
+     20.140      0.233 RR    IC  Pipeline_EX_Stage|aluUnit|Equal0~15|datab
+     20.504      0.364 RF  CELL  Pipeline_EX_Stage|aluUnit|Equal0~15|combout
+     20.738      0.234 FF    IC  Pipeline_EX_Stage|ORGate|o_F~0|datac
+     21.019      0.281 FF  CELL  Pipeline_EX_Stage|ORGate|o_F~0|combout
+     21.019      0.000 FF    IC  Pipeline_EX_MEM|reg_Branch|s_Q|d
+     21.123      0.104 FF  CELL  EX_MEM:Pipeline_EX_MEM|dffg:reg_Branch|s_Q
+ Data Required Path:
+ Total (ns)  Incr (ns)     Type  Element
+ ==========  ========= ==  ====  ===================================
+     20.000     20.000           latch edge time
+     22.934      2.934  R        clock network delay
+     22.966      0.032           clock pessimism removed
+     22.946     -0.020           clock uncertainty
+     22.964      0.018     uTsu  EX_MEM:Pipeline_EX_MEM|dffg:reg_Branch|s_Q
+ Data Arrival Time  :    21.123
+ Data Required Time :    22.964
+ Slack              :     1.841
+ ===================================================================

@@ -1,0 +1,41 @@
+[N
+5
+2
+8 mux2t1_n
+4
+1 N
+5
+6 addsub
+1
+54 /home/tbibus/CprE381/Project1/singlecyclemips/ALU/work
+3
+10 structural
+]
+[G
+1
+2
+3
+1
+4
+1
+0
+32
+0
+0 0
+0
+0
+]
+[G
+1
+5
+3
+1
+4
+1
+0
+32
+0
+0 0
+0
+0
+]
